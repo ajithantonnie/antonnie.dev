@@ -1,69 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 3 topics
+Already used today: 6 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
+  Added: DWP confirms cyber attack forced it to take pension and benefits systems offline
   Added: Argentina's bid to stop Falklands oil drilling rejected
-  Added: Pensions and benefits services still down after 'cyber incident'
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind
-Found 2 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 1
-Need 1 more unique topics, expanding search...
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
 Searching additional news sources...
-  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Tarantulas, scorpions and more found in luggage at Peru airport
-Added expanded search topic: Tarantulas, scorpions and more found in luggage at Peru airport
-Saved 6 topics for 2026-11-28
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+Added expanded search topic: Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+Added expanded search topic: Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+Saved 9 topics for 2026-11-28
 Returning 3 unique trending topics:
-  1. Argentina's bid to stop Falklands oil drilling rejected (from BBC News)
-  2. Pensions and benefits services still down after 'cyber incident' (from BBC News)
-  3. Tarantulas, scorpions and more found in luggage at Peru airport (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  1. DWP confirms cyber attack forced it to take pension and benefits systems offline (from BBC News)
+  2. Former minister arrested in Paraguay’s latest Ueno Bank failure fallout (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Argentina's bid to stop Falklands oil drilling rejected
-Searching Google for: Argentina's bid to stop Falklands oil drilling rejected
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DArgentina%2527s%252Bbid%252Bto%252Bstop%252BFalklands%252Boil%252Bdrilling%252Brejected%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsuL-iGMKZq9gGIjC6oSdUyP0mROBkfyY3cVnBHLBJrBj-gU6Zh-ULPsFC2Pi3TZvn7Dzp1yOJogCdEmQyCGpDUmNkZW5yWgFDYJz_86vu0ZudlgE
+Processing trending topic: DWP confirms cyber attack forced it to take pension and benefits systems offline
+Searching Google for: DWP confirms cyber attack forced it to take pension and benefits systems offline
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DDWP%252Bconfirms%252Bcyber%252Battack%252Bforced%252Bit%252Bto%252Btake%252Bpension%252Band%252Bbenefits%252Bsystems%252Boffline%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSHd4SSGMH7rNgGIjB5kYw_YPlYrpW_yiiHPKeelGyO-ASAkykqA3MDUA4fJiSPCjyEP0LcAT-wicqTLKcyCGpDUmNkZW5yWgFDYNCLiPKd3-zYpQE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: argentinas-bid-to-stop-falklands-oil-drilling-reje_20261128_1244.html
-✓ Created comprehensive article: argentinas-bid-to-stop-falklands-oil-drilling-reje_20261128_1244.html
+Successfully created file: dwp-confirms-cyber-attack-forced-it-to-take-pensio_20261128_2047.html
+✓ Created comprehensive article: dwp-confirms-cyber-attack-forced-it-to-take-pensio_20261128_2047.html
 
-Processing trending topic: Pensions and benefits services still down after 'cyber incident'
-Searching Google for: Pensions and benefits services still down after 'cyber incident'
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DPensions%252Band%252Bbenefits%252Bservices%252Bstill%252Bdown%252Bafter%252B%2527cyber%252Bincident%2527%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsuL-iGMiZq9gGIjADaL3PBmDSE2mvIolo8AxkF5VUJH0HVX_cBbafROP_DWDfswdFuEWMv8zO9G777KUyCGpDUmNkZW5yWgFDYKXn--TV167HmwE
+Processing trending topic: Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+Searching Google for: Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DFormer%252Bminister%252Barrested%252Bin%252BParaguay%25E2%2580%2599s%252Blatest%252BUeno%252BBank%252Bfailure%252Bfallout%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSHd4SSGMj7rNgGIjBmmqk2ArERBgw0i8B_OZCbzpyVjod5-_7exedewqY1j1ZdT8X_pl7o0Kfbfxz2S0UyCGpDUmNkZW5yWgFDYIeyvJPrw4X_ogE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: pensions-and-benefits-services-still-down-after-cy_20261128_1245.html
-✓ Created comprehensive article: pensions-and-benefits-services-still-down-after-cy_20261128_1245.html
+Successfully created file: former-minister-arrested-in-paraguays-latest-ueno-_20261128_2047.html
+✓ Created comprehensive article: former-minister-arrested-in-paraguays-latest-ueno-_20261128_2047.html
 
-Processing trending topic: Tarantulas, scorpions and more found in luggage at Peru airport
-Searching Google for: Tarantulas, scorpions and more found in luggage at Peru airport
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTarantulas%252C%252Bscorpions%252Band%252Bmore%252Bfound%252Bin%252Bluggage%252Bat%252BPeru%252Bairport%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsuL-iGM6Zq9gGIjDu7nPSLzl8MyBKaWguxGc7vtbXgLDvi--JmKg68PSaY7MicWu43jBQF-fSdhEk7zYyCGpDUmNkZW5yWgFDYI686-Hz0PPWLQ
+Processing trending topic: Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+Searching Google for: Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DNetanyahu%252Boffers%252Bto%252Brotate%252BIsraeli%252Bpremiership%252Bwith%252BGadi%252BEisenkot%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSHd4SSGM77rNgGIjASHFzPBZ8RAiCjzaFdxjlBClBlcpZko2XdvnIy9kelw5OcnMmNwboSS-WBBmChV5IyCGpDUmNkZW5yWgFDYMSniKXirtyWBg
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: tarantulas-scorpions-and-more-found-in-luggage-at-_20261128_1245.html
-✓ Created comprehensive article: tarantulas-scorpions-and-more-found-in-luggage-at-_20261128_1245.html
+Successfully created file: netanyahu-offers-to-rotate-israeli-premiership-wit_20261128_2047.html
+✓ Created comprehensive article: netanyahu-offers-to-rotate-israeli-premiership-wit_20261128_2047.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: us-too-focused-on-middle-east-and-not-pushing-russ_20261127_0247.html
-Cleaned old post to keep top 30 limit: un-gaza-rapporteur-francesca-albanese-denied-entry_20261127_2043.html
-Cleaned old post to keep top 30 limit: catherines-emotional-cancer-documentary-strips-awa_20261128_0308.html
+Cleaned old post to keep top 30 limit: tarantulas-scorpions-and-more-found-in-luggage-at-_20261128_1245.html
+Cleaned old post to keep top 30 limit: pensions-and-benefits-services-still-down-after-cy_20261128_1245.html
+Cleaned old post to keep top 30 limit: argentinas-bid-to-stop-falklands-oil-drilling-reje_20261128_1244.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Argentina's bid to stop Falklands oil drilling rejected
+   • DWP confirms cyber attack forced it to take pension and benefits systems offline
      Sources: bbc.com, cnn.com, reuters.com
-   • Pensions and benefits services still down after 'cyber incident'
+   • Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
      Sources: bbc.com, cnn.com, reuters.com
-   • Tarantulas, scorpions and more found in luggage at Peru airport
+   • Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
      Sources: bbc.com, cnn.com, reuters.com
