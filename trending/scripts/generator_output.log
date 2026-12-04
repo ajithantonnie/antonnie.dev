@@ -1,65 +1,69 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
-  Added: US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
-  Added: Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
+  Added: Man jailed for murdering woman, 24, in attack copying Dexter TV show
+  Added: 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-04
+Found 2 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 1
+Need 1 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Trump ex-national security adviser Bolton sentenced to six months in prison
+Added expanded search topic: Trump ex-national security adviser Bolton sentenced to six months in prison
+Saved 6 topics for 2026-12-04
 Returning 3 unique trending topics:
-  1. US 'concerned' by reported plans to extend BBC licence fee to streaming platforms (from BBC News)
-  2. Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop (from BBC News)
-  3. Arrest of wildlife reserve head sparks debate over conservation in Kenya (from The Guardian)
+  1. Man jailed for murdering woman, 24, in attack copying Dexter TV show (from BBC News)
+  2. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman (from BBC News)
+  3. Trump ex-national security adviser Bolton sentenced to six months in prison (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
-Searching Google for: US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUS%252B%2527concerned%2527%252Bby%252Breported%252Bplans%252Bto%252Bextend%252BBBC%252Blicence%252Bfee%252Bto%252Bstreaming%252Bplatforms%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSAVSblGNWQytgGIjAUZf_cUEYuijnPQrOoPZulcpCrhcT7AzVusTQhfNORqS9wX5HeOI_AXz8CWXDF_BMyCGpDUmNkZW5yWgFDYOfku_380syrVw
+Processing trending topic: Man jailed for murdering woman, 24, in attack copying Dexter TV show
+Searching Google for: Man jailed for murdering woman, 24, in attack copying Dexter TV show
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMan%252Bjailed%252Bfor%252Bmurdering%252Bwoman%252C%252B24%252C%252Bin%252Battack%252Bcopying%252BDexter%252BTV%252Bshow%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSszhd-GLeUzNgGIjApjSIds16iE9XOlqxUp8whicBnFNChTSgF6MAIKKmeX_bTY1pW1JxAkFTuWPV_XSQyCGpDUmNkZW5yWgFDYK6x4Mqrpriv3wE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: us-concerned-by-reported-plans-to-extend-bbc-licen_20261204_0931.html
-✓ Created comprehensive article: us-concerned-by-reported-plans-to-extend-bbc-licen_20261204_0931.html
+Successfully created file: man-jailed-for-murdering-woman-24-in-attack-copyin_20261204_1845.html
+✓ Created comprehensive article: man-jailed-for-murdering-woman-24-in-attack-copyin_20261204_1845.html
 
-Processing trending topic: Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
-Searching Google for: Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DDog-poo%252Bdecoys%252Band%252BDIY%252Bdetectives%252B-%252Bparcel-theft%252Bvictims%252Btackle%252Bcrimes%252Bpolice%252Bcan%2527t%252Bstop%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSAVSblGNyQytgGIjDBFkKOHvqUDAqy90yopHVV0wS2G_GpPyrPg_DDLxp3A09TW1F4bFUky36ub0w5szoyCGpDUmNkZW5yWgFDYISUxeHJ17O2hwE
+Processing trending topic: 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
+Searching Google for: 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2527Dexter%2527%252Bkiller%252Bbinge-watched%252Bevery%252Bepisode%252Bone%252Bsummer%252B-%252Bmonths%252Blater%252Bhe%252Bmurdered%252Ba%252Bwoman%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSszhd-GL6UzNgGIjA3ncgZHFeXBUYk6gYIE0oGk4tdZM8u4bfquKKeokzm_x2rqdq95kKOM5sPlV6f25QyCGpDUmNkZW5yWgFDYOqM6uLd7_yn6gE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: dog-poo-decoys-and-diy-detectives-parcel-theft-vic_20261204_0931.html
-✓ Created comprehensive article: dog-poo-decoys-and-diy-detectives-parcel-theft-vic_20261204_0931.html
+Successfully created file: dexter-killer-binge-watched-every-episode-one-summ_20261204_1845.html
+✓ Created comprehensive article: dexter-killer-binge-watched-every-episode-one-summ_20261204_1845.html
 
-Processing trending topic: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Searching Google for: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DArrest%252Bof%252Bwildlife%252Breserve%252Bhead%252Bsparks%252Bdebate%252Bover%252Bconservation%252Bin%252BKenya%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSAVSblGOKQytgGIjC4wGufjdDSZ6ZMwY-pF3xE1pa9UlR4Hwz7jXEASxseCL_kkfNtoH3cJUa8D258w7kyCGpDUmNkZW5yWgFDYOqc6NuW75yxfw
+Processing trending topic: Trump ex-national security adviser Bolton sentenced to six months in prison
+Searching Google for: Trump ex-national security adviser Bolton sentenced to six months in prison
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTrump%252Bex-national%252Bsecurity%252Badviser%252BBolton%252Bsentenced%252Bto%252Bsix%252Bmonths%252Bin%252Bprison%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSszhd-GMSUzNgGIjBnrY4YNVqD0APFPKcJiwQBYeIetJT_6ULnFFIydlI7G_jzfj4eF9Tn9iDYsbevbRUyCGpDUmNkZW5yWgFDYKe-jdnJq47kEQ
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: arrest-of-wildlife-reserve-head-sparks-debate-over_20261204_0931.html
-✓ Created comprehensive article: arrest-of-wildlife-reserve-head-sparks-debate-over_20261204_0931.html
+Successfully created file: trump-ex-national-security-adviser-bolton-sentence_20261204_1845.html
+✓ Created comprehensive article: trump-ex-national-security-adviser-bolton-sentence_20261204_1845.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: the-extraordinary-life-of-an-icon-of-british-cinem_20261201_1839.html
-Cleaned old post to keep top 30 limit: victims-groups-and-pm-welcome-channel-4-dropping-h_20261202_1528.html
-Cleaned old post to keep top 30 limit: david-jason-says-online-allegations-of-being-a-sex_20261203_1750.html
+Cleaned old post to keep top 30 limit: sir-michael-caine-a-screen-legend-in-pictures_20261201_1839.html
+Cleaned old post to keep top 30 limit: arrest-of-wildlife-reserve-head-sparks-debate-over_20261204_0931.html
+Cleaned old post to keep top 30 limit: us-concerned-by-reported-plans-to-extend-bbc-licen_20261204_0931.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
+   • Man jailed for murdering woman, 24, in attack copying Dexter TV show
      Sources: bbc.com, cnn.com, reuters.com
-   • Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
+   • 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
      Sources: bbc.com, cnn.com, reuters.com
-   • Arrest of wildlife reserve head sparks debate over conservation in Kenya
+   • Trump ex-national security adviser Bolton sentenced to six months in prison
      Sources: bbc.com, cnn.com, reuters.com
