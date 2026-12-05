@@ -1,65 +1,69 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
-  Added: Man jailed for murdering woman, 24, in attack copying Dexter TV show
-  Added: Five killed in explosion at Russian nuclear centre, officials say
+  Added: Keep AI under human control or risk extinction, Anthropic investor warns
+  Added: Heart surgeon linked to seven patient deaths sacked by NHS
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-05
+Found 2 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 1
+Need 1 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
+Added expanded search topic: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
+Saved 6 topics for 2026-12-05
 Returning 3 unique trending topics:
-  1. Man jailed for murdering woman, 24, in attack copying Dexter TV show (from BBC News)
-  2. Five killed in explosion at Russian nuclear centre, officials say (from BBC News)
-  3. Arrest of wildlife reserve head sparks debate over conservation in Kenya (from The Guardian)
+  1. Keep AI under human control or risk extinction, Anthropic investor warns (from BBC News)
+  2. Heart surgeon linked to seven patient deaths sacked by NHS (from BBC News)
+  3. Sandpapergate did not sway Bancroft selection, says Australia’s McDonald (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Man jailed for murdering woman, 24, in attack copying Dexter TV show
-Searching Google for: Man jailed for murdering woman, 24, in attack copying Dexter TV show
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMan%252Bjailed%252Bfor%252Bmurdering%252Bwoman%252C%252B24%252C%252Bin%252Battack%252Bcopying%252BDexter%252BTV%252Bshow%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSs1M51GJ3UzdgGIjCdpvNuXN8mVDGCfnbx57NT3M4kD7JSEN56Avpi_HSlomhOJI6fEYJJoEqmLxxyL60yCGpDUmNkZW5yWgFDYLyh8rysgKei3gE
+Processing trending topic: Keep AI under human control or risk extinction, Anthropic investor warns
+Searching Google for: Keep AI under human control or risk extinction, Anthropic investor warns
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DKeep%252BAI%252Bunder%252Bhuman%252Bcontrol%252Bor%252Brisk%252Bextinction%252C%252BAnthropic%252Binvestor%252Bwarns%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsswYqGNLHz9gGIjBFvL_8-w-IaeEGk0lw56KaY14QoKw_ldi-4BAIObMKDwz65gHp6RZhPFrh4pqlb2oyCGpDUmNkZW5yWgFDYJj3mYn-o4jDpQE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: man-jailed-for-murdering-woman-24-in-attack-copyin_20261205_0134.html
-✓ Created comprehensive article: man-jailed-for-murdering-woman-24-in-attack-copyin_20261205_0134.html
+Successfully created file: keep-ai-under-human-control-or-risk-extinction-ant_20261205_1013.html
+✓ Created comprehensive article: keep-ai-under-human-control-or-risk-extinction-ant_20261205_1013.html
 
-Processing trending topic: Five killed in explosion at Russian nuclear centre, officials say
-Searching Google for: Five killed in explosion at Russian nuclear centre, officials say
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DFive%252Bkilled%252Bin%252Bexplosion%252Bat%252BRussian%252Bnuclear%252Bcentre%252C%252Bofficials%252Bsay%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSs1M51GKTUzdgGIjC17ZJcTIGDlCY2ay1I2BeUxnfhyssxH6_ku-H8GY_45hDkaP1yG2zpfAeZW9YqL-8yCGpDUmNkZW5yWgFDYLi-6IzTkp2jwAE
+Processing trending topic: Heart surgeon linked to seven patient deaths sacked by NHS
+Searching Google for: Heart surgeon linked to seven patient deaths sacked by NHS
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DHeart%252Bsurgeon%252Blinked%252Bto%252Bseven%252Bpatient%252Bdeaths%252Bsacked%252Bby%252BNHS%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsswYqGNnHz9gGIjAnKU79NK1X51OcWTBaoOf8KMB57Pg2JLyDlBONprftLaDtx-ixgCZiDtrnrZX-4UsyCGpDUmNkZW5yWgFDYJ_dg_KQgoOv0QE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: five-killed-in-explosion-at-russian-nuclear-centre_20261205_0134.html
-✓ Created comprehensive article: five-killed-in-explosion-at-russian-nuclear-centre_20261205_0134.html
+Successfully created file: heart-surgeon-linked-to-seven-patient-deaths-sacke_20261205_1013.html
+✓ Created comprehensive article: heart-surgeon-linked-to-seven-patient-deaths-sacke_20261205_1013.html
 
-Processing trending topic: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Searching Google for: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DArrest%252Bof%252Bwildlife%252Breserve%252Bhead%252Bsparks%252Bdebate%252Bover%252Bconservation%252Bin%252BKenya%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSs1M51GKrUzdgGIjAjS1CBW0tBSivMr2qlDeowneCE1lGDqtKGxEojS2KgWw8WOMdfL591F1UCf0XBXCsyCGpDUmNkZW5yWgFDYO7Mhd_s4MHC-wE
+Processing trending topic: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
+Searching Google for: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DSandpapergate%252Bdid%252Bnot%252Bsway%252BBancroft%252Bselection%252C%252Bsays%252BAustralia%25E2%2580%2599s%252BMcDonald%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsswYqGN_Hz9gGIjBdyc6vgLxPfsLmNXGMdaP7X6X_JrxVKpBRkTsFa5lJhSiVHV90fX4ljFG-AjshGVIyCGpDUmNkZW5yWgFDYPKPjoCni7LcwAE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: arrest-of-wildlife-reserve-head-sparks-debate-over_20261205_0134.html
-✓ Created comprehensive article: arrest-of-wildlife-reserve-head-sparks-debate-over_20261205_0134.html
+Successfully created file: sandpapergate-did-not-sway-bancroft-selection-says_20261205_1013.html
+✓ Created comprehensive article: sandpapergate-did-not-sway-bancroft-selection-says_20261205_1013.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: dexter-killer-binge-watched-every-episode-one-summ_20261204_1845.html
-Cleaned old post to keep top 30 limit: trump-ex-national-security-adviser-bolton-sentence_20261204_1845.html
-Cleaned old post to keep top 30 limit: detention-of-nigerian-journalists-under-cyberstalk_20261203_1750.html
+Cleaned old post to keep top 30 limit: five-killed-in-explosion-at-russian-nuclear-centre_20261205_0134.html
+Cleaned old post to keep top 30 limit: man-jailed-for-murdering-woman-24-in-attack-copyin_20261205_0134.html
+Cleaned old post to keep top 30 limit: arrest-of-wildlife-reserve-head-sparks-debate-over_20261205_0134.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Man jailed for murdering woman, 24, in attack copying Dexter TV show
+   • Keep AI under human control or risk extinction, Anthropic investor warns
      Sources: bbc.com, cnn.com, reuters.com
-   • Five killed in explosion at Russian nuclear centre, officials say
+   • Heart surgeon linked to seven patient deaths sacked by NHS
      Sources: bbc.com, cnn.com, reuters.com
-   • Arrest of wildlife reserve head sparks debate over conservation in Kenya
+   • Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
      Sources: bbc.com, cnn.com, reuters.com
