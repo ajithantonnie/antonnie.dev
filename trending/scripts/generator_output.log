@@ -1,69 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 3 topics
+Already used today: 6 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
+  Added: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
   Added: Keep AI under human control or risk extinction, Anthropic investor warns
-  Added: Heart surgeon linked to seven patient deaths sacked by NHS
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Found 2 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 1
-Need 1 more unique topics, expanding search...
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
 Searching additional news sources...
-  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
-Added expanded search topic: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
-Saved 6 topics for 2026-12-05
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Hezbollah chief vows political campaign to defend group’s ‘existence’
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Polls close in The Gambia as Adama Barrow seeks third term
+Added expanded search topic: Hezbollah chief vows political campaign to defend group’s ‘existence’
+Added expanded search topic: Polls close in The Gambia as Adama Barrow seeks third term
+Saved 9 topics for 2026-12-05
 Returning 3 unique trending topics:
-  1. Keep AI under human control or risk extinction, Anthropic investor warns (from BBC News)
-  2. Heart surgeon linked to seven patient deaths sacked by NHS (from BBC News)
-  3. Sandpapergate did not sway Bancroft selection, says Australia’s McDonald (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  1. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks (from BBC News)
+  2. Hezbollah chief vows political campaign to defend group’s ‘existence’ (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Polls close in The Gambia as Adama Barrow seeks third term (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Keep AI under human control or risk extinction, Anthropic investor warns
-Searching Google for: Keep AI under human control or risk extinction, Anthropic investor warns
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DKeep%252BAI%252Bunder%252Bhuman%252Bcontrol%252Bor%252Brisk%252Bextinction%252C%252BAnthropic%252Binvestor%252Bwarns%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsswYqGNLHz9gGIjBFvL_8-w-IaeEGk0lw56KaY14QoKw_ldi-4BAIObMKDwz65gHp6RZhPFrh4pqlb2oyCGpDUmNkZW5yWgFDYJj3mYn-o4jDpQE
+Processing trending topic: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+Searching Google for: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMI6%252Bchief%252Baccuses%252BRussia%252Bof%252Bsabotage%252C%252Bassassinations%252Band%252Bcyber%252Battacks%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqU3jGN3B0dgGIjBG8j7lHCMx7DbhXG9ODVm5JmKARH1z3uYRJbtb9Drc36ldw_IP4wM7O8FyHug3NdIyCGpDUmNkZW5yWgFDYPPY2t2T-cjnlgE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: keep-ai-under-human-control-or-risk-extinction-ant_20261205_1013.html
-✓ Created comprehensive article: keep-ai-under-human-control-or-risk-extinction-ant_20261205_1013.html
+Successfully created file: mi6-chief-accuses-russia-of-sabotage-assassination_20261205_1907.html
+✓ Created comprehensive article: mi6-chief-accuses-russia-of-sabotage-assassination_20261205_1907.html
 
-Processing trending topic: Heart surgeon linked to seven patient deaths sacked by NHS
-Searching Google for: Heart surgeon linked to seven patient deaths sacked by NHS
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DHeart%252Bsurgeon%252Blinked%252Bto%252Bseven%252Bpatient%252Bdeaths%252Bsacked%252Bby%252BNHS%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsswYqGNnHz9gGIjAnKU79NK1X51OcWTBaoOf8KMB57Pg2JLyDlBONprftLaDtx-ixgCZiDtrnrZX-4UsyCGpDUmNkZW5yWgFDYJ_dg_KQgoOv0QE
+Processing trending topic: Hezbollah chief vows political campaign to defend group’s ‘existence’
+Searching Google for: Hezbollah chief vows political campaign to defend group’s ‘existence’
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DHezbollah%252Bchief%252Bvows%252Bpolitical%252Bcampaign%252Bto%252Bdefend%252Bgroup%25E2%2580%2599s%252B%25E2%2580%2598existence%25E2%2580%2599%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqU3jGOTB0dgGIjAUlqFm4dSv5vLDKonevH83o1_4KXhFQq2NZU_ZmAkzovqTxNWKzh4HhxS8dMYsCKMyCGpDUmNkZW5yWgFDYPeR4qySl5bI5QE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: heart-surgeon-linked-to-seven-patient-deaths-sacke_20261205_1013.html
-✓ Created comprehensive article: heart-surgeon-linked-to-seven-patient-deaths-sacke_20261205_1013.html
+Successfully created file: hezbollah-chief-vows-political-campaign-to-defend-_20261205_1907.html
+✓ Created comprehensive article: hezbollah-chief-vows-political-campaign-to-defend-_20261205_1907.html
 
-Processing trending topic: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
-Searching Google for: Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DSandpapergate%252Bdid%252Bnot%252Bsway%252BBancroft%252Bselection%252C%252Bsays%252BAustralia%25E2%2580%2599s%252BMcDonald%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsswYqGN_Hz9gGIjBdyc6vgLxPfsLmNXGMdaP7X6X_JrxVKpBRkTsFa5lJhSiVHV90fX4ljFG-AjshGVIyCGpDUmNkZW5yWgFDYPKPjoCni7LcwAE
+Processing trending topic: Polls close in The Gambia as Adama Barrow seeks third term
+Searching Google for: Polls close in The Gambia as Adama Barrow seeks third term
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DPolls%252Bclose%252Bin%252BThe%252BGambia%252Bas%252BAdama%252BBarrow%252Bseeks%252Bthird%252Bterm%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqU3jGOrB0dgGIjDmuutHD2s3fwJW1UMZCCe1NipG6UmuizQN8y8IVUa4d0u2M5s-Hacu12rEDg38NuAyCGpDUmNkZW5yWgFDYPKO1oeH6LfA3AE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: sandpapergate-did-not-sway-bancroft-selection-says_20261205_1013.html
-✓ Created comprehensive article: sandpapergate-did-not-sway-bancroft-selection-says_20261205_1013.html
+Successfully created file: polls-close-in-the-gambia-as-adama-barrow-seeks-th_20261205_1907.html
+✓ Created comprehensive article: polls-close-in-the-gambia-as-adama-barrow-seeks-th_20261205_1907.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: five-killed-in-explosion-at-russian-nuclear-centre_20261205_0134.html
-Cleaned old post to keep top 30 limit: man-jailed-for-murdering-woman-24-in-attack-copyin_20261205_0134.html
-Cleaned old post to keep top 30 limit: arrest-of-wildlife-reserve-head-sparks-debate-over_20261205_0134.html
+Cleaned old post to keep top 30 limit: why-has-poundland-collapsed-and-what-happens-next_20261125_1757.html
+Cleaned old post to keep top 30 limit: heart-surgeon-linked-to-seven-patient-deaths-sacke_20261205_1013.html
+Cleaned old post to keep top 30 limit: dog-poo-decoys-and-diy-detectives-parcel-theft-vic_20261204_0931.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Keep AI under human control or risk extinction, Anthropic investor warns
+   • MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
      Sources: bbc.com, cnn.com, reuters.com
-   • Heart surgeon linked to seven patient deaths sacked by NHS
+   • Hezbollah chief vows political campaign to defend group’s ‘existence’
      Sources: bbc.com, cnn.com, reuters.com
-   • Sandpapergate did not sway Bancroft selection, says Australia’s McDonald
+   • Polls close in The Gambia as Adama Barrow seeks third term
      Sources: bbc.com, cnn.com, reuters.com
