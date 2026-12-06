@@ -1,71 +1,65 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 6 topics
+Already used today: 0 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
+  Added: US military executes Fort Hood attacker by firing squad
   Added: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
-  Added: Keep AI under human control or risk extinction, Anthropic investor warns
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Found 1 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 2
-Need 2 more unique topics, expanding search...
-Searching additional news sources...
-  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Hezbollah chief vows political campaign to defend group’s ‘existence’
-  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Polls close in The Gambia as Adama Barrow seeks third term
-Added expanded search topic: Hezbollah chief vows political campaign to defend group’s ‘existence’
-Added expanded search topic: Polls close in The Gambia as Adama Barrow seeks third term
-Saved 9 topics for 2026-12-05
+Found 3 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 0
+Saved 3 topics for 2026-12-06
 Returning 3 unique trending topics:
-  1. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks (from BBC News)
-  2. Hezbollah chief vows political campaign to defend group’s ‘existence’ (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
-  3. Polls close in The Gambia as Adama Barrow seeks third term (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  1. US military executes Fort Hood attacker by firing squad (from BBC News)
+  2. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks (from BBC News)
+  3. Arrest of wildlife reserve head sparks debate over conservation in Kenya (from The Guardian)
+
+Processing trending topic: US military executes Fort Hood attacker by firing squad
+Searching Google for: US military executes Fort Hood attacker by firing squad
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUS%252Bmilitary%252Bexecutes%252BFort%252BHood%252Battacker%252Bby%252Bfiring%252Bsquad%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQU7DRXGPH10tgGIjBsOcWILVwHOkH7-9nuKq6nSsV-fwqvQ0qIme58MTcZ-8zoFGBKQ1uRHxyJ2uxXV-oyCGpDUmNkZW5yWgFDYP-9_6WtqPa8FQ
+Using fallback results instead
+Extracting content from: bbc.com
+Extracting content from: cnn.com
+Extracting content from: reuters.com
+Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
+Successfully created file: us-military-executes-fort-hood-attacker-by-firing-_20261206_0131.html
+✓ Created comprehensive article: us-military-executes-fort-hood-attacker-by-firing-_20261206_0131.html
 
 Processing trending topic: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
 Searching Google for: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMI6%252Bchief%252Baccuses%252BRussia%252Bof%252Bsabotage%252C%252Bassassinations%252Band%252Bcyber%252Battacks%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqU3jGN3B0dgGIjBG8j7lHCMx7DbhXG9ODVm5JmKARH1z3uYRJbtb9Drc36ldw_IP4wM7O8FyHug3NdIyCGpDUmNkZW5yWgFDYPPY2t2T-cjnlgE
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMI6%252Bchief%252Baccuses%252BRussia%252Bof%252Bsabotage%252C%252Bassassinations%252Band%252Bcyber%252Battacks%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQU7DRXGPj10tgGIjD9CBzbFEXMx7x27zwZYjBrDfr0L-z6f-XG6qQIsejNGMx8V6o4R2ueahVVvtOkJdAyCGpDUmNkZW5yWgFDYPSY2JfU2vT5Qw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: mi6-chief-accuses-russia-of-sabotage-assassination_20261205_1907.html
-✓ Created comprehensive article: mi6-chief-accuses-russia-of-sabotage-assassination_20261205_1907.html
+Successfully created file: mi6-chief-accuses-russia-of-sabotage-assassination_20261206_0131.html
+✓ Created comprehensive article: mi6-chief-accuses-russia-of-sabotage-assassination_20261206_0131.html
 
-Processing trending topic: Hezbollah chief vows political campaign to defend group’s ‘existence’
-Searching Google for: Hezbollah chief vows political campaign to defend group’s ‘existence’
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DHezbollah%252Bchief%252Bvows%252Bpolitical%252Bcampaign%252Bto%252Bdefend%252Bgroup%25E2%2580%2599s%252B%25E2%2580%2598existence%25E2%2580%2599%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqU3jGOTB0dgGIjAUlqFm4dSv5vLDKonevH83o1_4KXhFQq2NZU_ZmAkzovqTxNWKzh4HhxS8dMYsCKMyCGpDUmNkZW5yWgFDYPeR4qySl5bI5QE
+Processing trending topic: Arrest of wildlife reserve head sparks debate over conservation in Kenya
+Searching Google for: Arrest of wildlife reserve head sparks debate over conservation in Kenya
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DArrest%252Bof%252Bwildlife%252Breserve%252Bhead%252Bsparks%252Bdebate%252Bover%252Bconservation%252Bin%252BKenya%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQU7DRXGP710tgGIjBFTydlgfP_1USSXgTNCG_vX3gfbrIV1taGOOLuLzL9e-EJlbiNCsPgkttD4dVcQi8yCGpDUmNkZW5yWgFDYJPs_OX25bjbbQ
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: hezbollah-chief-vows-political-campaign-to-defend-_20261205_1907.html
-✓ Created comprehensive article: hezbollah-chief-vows-political-campaign-to-defend-_20261205_1907.html
-
-Processing trending topic: Polls close in The Gambia as Adama Barrow seeks third term
-Searching Google for: Polls close in The Gambia as Adama Barrow seeks third term
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DPolls%252Bclose%252Bin%252BThe%252BGambia%252Bas%252BAdama%252BBarrow%252Bseeks%252Bthird%252Bterm%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqU3jGOrB0dgGIjDmuutHD2s3fwJW1UMZCCe1NipG6UmuizQN8y8IVUa4d0u2M5s-Hacu12rEDg38NuAyCGpDUmNkZW5yWgFDYPKO1oeH6LfA3AE
-Using fallback results instead
-Extracting content from: bbc.com
-Extracting content from: cnn.com
-Extracting content from: reuters.com
-Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: polls-close-in-the-gambia-as-adama-barrow-seeks-th_20261205_1907.html
-✓ Created comprehensive article: polls-close-in-the-gambia-as-adama-barrow-seeks-th_20261205_1907.html
+Successfully created file: arrest-of-wildlife-reserve-head-sparks-debate-over_20261206_0131.html
+✓ Created comprehensive article: arrest-of-wildlife-reserve-head-sparks-debate-over_20261206_0131.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: why-has-poundland-collapsed-and-what-happens-next_20261125_1757.html
-Cleaned old post to keep top 30 limit: heart-surgeon-linked-to-seven-patient-deaths-sacke_20261205_1013.html
-Cleaned old post to keep top 30 limit: dog-poo-decoys-and-diy-detectives-parcel-theft-vic_20261204_0931.html
+Cleaned old post to keep top 30 limit: polls-close-in-the-gambia-as-adama-barrow-seeks-th_20261205_1907.html
+Cleaned old post to keep top 30 limit: zelensky-criticises-strange-trump-putin-friendship_20261127_1148.html
+Cleaned old post to keep top 30 limit: hezbollah-chief-vows-political-campaign-to-defend-_20261205_1907.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
+   • US military executes Fort Hood attacker by firing squad
+     Sources: bbc.com, cnn.com, reuters.com
    • MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
      Sources: bbc.com, cnn.com, reuters.com
-   • Hezbollah chief vows political campaign to defend group’s ‘existence’
-     Sources: bbc.com, cnn.com, reuters.com
-   • Polls close in The Gambia as Adama Barrow seeks third term
+   • Arrest of wildlife reserve head sparks debate over conservation in Kenya
      Sources: bbc.com, cnn.com, reuters.com
