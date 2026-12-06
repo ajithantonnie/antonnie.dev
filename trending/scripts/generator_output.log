@@ -1,65 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: US military executes Fort Hood attacker by firing squad
-  Added: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+  Added: Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-06
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Canada women crowned CONCACAF champions with 3-1 win over Jamaica
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: OpenAI, Anthropic say speeding up efforts to upgrade encryption systems
+Added expanded search topic: Canada women crowned CONCACAF champions with 3-1 win over Jamaica
+Added expanded search topic: OpenAI, Anthropic say speeding up efforts to upgrade encryption systems
+Saved 6 topics for 2026-12-06
 Returning 3 unique trending topics:
-  1. US military executes Fort Hood attacker by firing squad (from BBC News)
-  2. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks (from BBC News)
-  3. Arrest of wildlife reserve head sparks debate over conservation in Kenya (from The Guardian)
+  1. Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch (from BBC News)
+  2. Canada women crowned CONCACAF champions with 3-1 win over Jamaica (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. OpenAI, Anthropic say speeding up efforts to upgrade encryption systems (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: US military executes Fort Hood attacker by firing squad
-Searching Google for: US military executes Fort Hood attacker by firing squad
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUS%252Bmilitary%252Bexecutes%252BFort%252BHood%252Battacker%252Bby%252Bfiring%252Bsquad%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQU7DRXGPH10tgGIjBsOcWILVwHOkH7-9nuKq6nSsV-fwqvQ0qIme58MTcZ-8zoFGBKQ1uRHxyJ2uxXV-oyCGpDUmNkZW5yWgFDYP-9_6WtqPa8FQ
+Processing trending topic: Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
+Searching Google for: Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DAdding%252BBBC%252Blicence%252Bfee%252Bto%252Bstreaming%252Bsubscriptions%252Bwould%252Bbe%252Bunfair%252C%252Bsays%252BBadenoch%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQEm8T4GIfi1NgGIjAsZqq5VZxOjFeCtlsjT9zXb8qcK6GV3CBXTiy7FzS9_eB-e_KzADaxtwLIjvbdP44yCGpDUmNkZW5yWgFDYPL8xcmExrSSNg
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: us-military-executes-fort-hood-attacker-by-firing-_20261206_0131.html
-✓ Created comprehensive article: us-military-executes-fort-hood-attacker-by-firing-_20261206_0131.html
+Successfully created file: adding-bbc-licence-fee-to-streaming-subscriptions-_20261206_0955.html
+✓ Created comprehensive article: adding-bbc-licence-fee-to-streaming-subscriptions-_20261206_0955.html
 
-Processing trending topic: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
-Searching Google for: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMI6%252Bchief%252Baccuses%252BRussia%252Bof%252Bsabotage%252C%252Bassassinations%252Band%252Bcyber%252Battacks%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQU7DRXGPj10tgGIjD9CBzbFEXMx7x27zwZYjBrDfr0L-z6f-XG6qQIsejNGMx8V6o4R2ueahVVvtOkJdAyCGpDUmNkZW5yWgFDYPSY2JfU2vT5Qw
+Processing trending topic: Canada women crowned CONCACAF champions with 3-1 win over Jamaica
+Searching Google for: Canada women crowned CONCACAF champions with 3-1 win over Jamaica
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DCanada%252Bwomen%252Bcrowned%252BCONCACAF%252Bchampions%252Bwith%252B3-1%252Bwin%252Bover%252BJamaica%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQEm8T4GI7i1NgGIjBhjE47oSlwOnlf3zRiJSvw1lDQfi1piXoPUerAHJH_X6l9NOVRZMnlBxw2Sv24UKEyCGpDUmNkZW5yWgFDYL6_vIvvh9e0_QE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: mi6-chief-accuses-russia-of-sabotage-assassination_20261206_0131.html
-✓ Created comprehensive article: mi6-chief-accuses-russia-of-sabotage-assassination_20261206_0131.html
+Successfully created file: canada-women-crowned-concacaf-champions-with-3-1-w_20261206_0955.html
+✓ Created comprehensive article: canada-women-crowned-concacaf-champions-with-3-1-w_20261206_0955.html
 
-Processing trending topic: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Searching Google for: Arrest of wildlife reserve head sparks debate over conservation in Kenya
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DArrest%252Bof%252Bwildlife%252Breserve%252Bhead%252Bsparks%252Bdebate%252Bover%252Bconservation%252Bin%252BKenya%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQU7DRXGP710tgGIjBFTydlgfP_1USSXgTNCG_vX3gfbrIV1taGOOLuLzL9e-EJlbiNCsPgkttD4dVcQi8yCGpDUmNkZW5yWgFDYJPs_OX25bjbbQ
+Processing trending topic: OpenAI, Anthropic say speeding up efforts to upgrade encryption systems
+Searching Google for: OpenAI, Anthropic say speeding up efforts to upgrade encryption systems
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DOpenAI%252C%252BAnthropic%252Bsay%252Bspeeding%252Bup%252Befforts%252Bto%252Bupgrade%252Bencryption%252Bsystems%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQEm8T4GJTi1NgGIjDFFeowUAaJyqYmTGvQzgEHvlCK4mf4fHvTGZd9NQpBmOzZNoVuSXmpzgSHb1_6hM8yCGpDUmNkZW5yWgFDYJTZ78fKp8CcDw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: arrest-of-wildlife-reserve-head-sparks-debate-over_20261206_0131.html
-✓ Created comprehensive article: arrest-of-wildlife-reserve-head-sparks-debate-over_20261206_0131.html
+Successfully created file: openai-anthropic-say-speeding-up-efforts-to-upgrad_20261206_0955.html
+✓ Created comprehensive article: openai-anthropic-say-speeding-up-efforts-to-upgrad_20261206_0955.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: polls-close-in-the-gambia-as-adama-barrow-seeks-th_20261205_1907.html
-Cleaned old post to keep top 30 limit: zelensky-criticises-strange-trump-putin-friendship_20261127_1148.html
-Cleaned old post to keep top 30 limit: hezbollah-chief-vows-political-campaign-to-defend-_20261205_1907.html
+Cleaned old post to keep top 30 limit: mi6-chief-accuses-russia-of-sabotage-assassination_20261205_1907.html
+Cleaned old post to keep top 30 limit: us-military-executes-fort-hood-attacker-by-firing-_20261206_0131.html
+Cleaned old post to keep top 30 limit: arrest-of-wildlife-reserve-head-sparks-debate-over_20261206_0131.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • US military executes Fort Hood attacker by firing squad
+   • Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
      Sources: bbc.com, cnn.com, reuters.com
-   • MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+   • Canada women crowned CONCACAF champions with 3-1 win over Jamaica
      Sources: bbc.com, cnn.com, reuters.com
-   • Arrest of wildlife reserve head sparks debate over conservation in Kenya
+   • OpenAI, Anthropic say speeding up efforts to upgrade encryption systems
      Sources: bbc.com, cnn.com, reuters.com
