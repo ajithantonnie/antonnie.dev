@@ -1,65 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
+  Added: How will the BBC licence fee change?
   Added: West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
-  Added: No 10 launches inquiry after leak of UK ambassador's Trump memo
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Survivors struggle to find help as sexual violence surges in DRC, doctors report
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-16
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Why has Australia sold half of its gold reserves?
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Some G20 leaders chose not to stay at Trump’s resort: Why that matters
+Added expanded search topic: Why has Australia sold half of its gold reserves?
+Added expanded search topic: Some G20 leaders chose not to stay at Trump’s resort: Why that matters
+Saved 6 topics for 2026-12-16
 Returning 3 unique trending topics:
-  1. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women (from BBC News)
-  2. No 10 launches inquiry after leak of UK ambassador's Trump memo (from BBC News)
-  3. Survivors struggle to find help as sexual violence surges in DRC, doctors report (from The Guardian)
+  1. How will the BBC licence fee change? (from BBC News)
+  2. Why has Australia sold half of its gold reserves? (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Some G20 leaders chose not to stay at Trump’s resort: Why that matters (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
-Searching Google for: West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWest%252BHam%252Bco-owner%252BDavid%252BSullivan%252Bfaces%252Bnew%252Bsexual%252Bmisconduct%252Bclaims%252Bfrom%252B12%252Bwomen%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgRo1ki3GOqLiNkGIjA7OHt0C2plmL5xdChKonsY_jI9tjyVLwhqbXKHDiZ1ktXfh7PS1sC3qEQvnPgCGn0yCGpDUmNkZW5yWgFDYO7M2Ymsoo3xYQ
+Processing trending topic: How will the BBC licence fee change?
+Searching Google for: How will the BBC licence fee change?
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DHow%252Bwill%252Bthe%252BBBC%252Blicence%252Bfee%252Bchange%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQw2TWWGM_RitkGIjDYl_m38XaeM6li3zYaq2qlMRcoS22DQtwyd__f01mFprD45AmRT2QwQ45jwmS4qMMyCGpDUmNkZW5yWgFDYPvb6_LPsMiDgwE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: west-ham-co-owner-david-sullivan-faces-new-sexual-_20261216_0330.html
-✓ Created comprehensive article: west-ham-co-owner-david-sullivan-faces-new-sexual-_20261216_0330.html
+Successfully created file: how-will-the-bbc-licence-fee-change_20261216_1505.html
+✓ Created comprehensive article: how-will-the-bbc-licence-fee-change_20261216_1505.html
 
-Processing trending topic: No 10 launches inquiry after leak of UK ambassador's Trump memo
-Searching Google for: No 10 launches inquiry after leak of UK ambassador's Trump memo
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DNo%252B10%252Blaunches%252Binquiry%252Bafter%252Bleak%252Bof%252BUK%252Bambassador%2527s%252BTrump%252Bmemo%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgRo1ki3GPGLiNkGIjDmNSB42pJPMA2EygG1kSyMZwXz8xtTMJDa2Y12br43eCgVFGBZlgN-QKKhqOKnRKkyCGpDUmNkZW5yWgFDYNPF1K7JsNz9TA
+Processing trending topic: Why has Australia sold half of its gold reserves?
+Searching Google for: Why has Australia sold half of its gold reserves?
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWhy%252Bhas%252BAustralia%252Bsold%252Bhalf%252Bof%252Bits%252Bgold%252Breserves%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQw2TWWGNXRitkGIjBUd5Czret3-0-zyVJGmXKM8aQRV-yS4eAdEbpUzevEKD54D5_udz_kFv0gwDZQzvAyCGpDUmNkZW5yWgFDYKrMzr6t_oaIbQ
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: no-10-launches-inquiry-after-leak-of-uk-ambassador_20261216_0331.html
-✓ Created comprehensive article: no-10-launches-inquiry-after-leak-of-uk-ambassador_20261216_0331.html
+Successfully created file: why-has-australia-sold-half-of-its-gold-reserves_20261216_1506.html
+✓ Created comprehensive article: why-has-australia-sold-half-of-its-gold-reserves_20261216_1506.html
 
-Processing trending topic: Survivors struggle to find help as sexual violence surges in DRC, doctors report
-Searching Google for: Survivors struggle to find help as sexual violence surges in DRC, doctors report
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DSurvivors%252Bstruggle%252Bto%252Bfind%252Bhelp%252Bas%252Bsexual%252Bviolence%252Bsurges%252Bin%252BDRC%252C%252Bdoctors%252Breport%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgRo1ki3GPiLiNkGIjCaaCjbuWJ0mGXm6ClJ43ize3AVf7qIQJyzrbhzMgPLcO1Sp6ax3oEjvRgiW9ckgh8yCGpDUmNkZW5yWgFDYL6dh5To4fXdOg
+Processing trending topic: Some G20 leaders chose not to stay at Trump’s resort: Why that matters
+Searching Google for: Some G20 leaders chose not to stay at Trump’s resort: Why that matters
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DSome%252BG20%252Bleaders%252Bchose%252Bnot%252Bto%252Bstay%252Bat%252BTrump%25E2%2580%2599s%252Bresort%253A%252BWhy%252Bthat%252Bmatters%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQw2TWWGNzRitkGIjDLfDp_PoCGdhh8o-piIkX5Zcx688jxPkwsGRIB3zV9iH31cMZJblD_V37ch14fiksyCGpDUmNkZW5yWgFDYN7o6r6vx7HnCA
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: survivors-struggle-to-find-help-as-sexual-violence_20261216_0331.html
-✓ Created comprehensive article: survivors-struggle-to-find-help-as-sexual-violence_20261216_0331.html
+Successfully created file: some-g20-leaders-chose-not-to-stay-at-trumps-resor_20261216_1506.html
+✓ Created comprehensive article: some-g20-leaders-chose-not-to-stay-at-trumps-resor_20261216_1506.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: trump-says-it-takes-two-to-tango-to-end-war-in-ukr_20261215_0721.html
-Cleaned old post to keep top 30 limit: world-on-borrowed-time-with-ai-safety-microsoft-wa_20261208_2146.html
-Cleaned old post to keep top 30 limit: goons-for-hire-gangs-using-tiktok-to-advertise-ser_20261214_0923.html
+Cleaned old post to keep top 30 limit: no-10-launches-inquiry-after-leak-of-uk-ambassador_20261216_0331.html
+Cleaned old post to keep top 30 limit: survivors-struggle-to-find-help-as-sexual-violence_20261216_0331.html
+Cleaned old post to keep top 30 limit: mad-about-mara-the-diy-dance-movement-helping-youn_20261129_0154.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+   • How will the BBC licence fee change?
      Sources: bbc.com, cnn.com, reuters.com
-   • No 10 launches inquiry after leak of UK ambassador's Trump memo
+   • Why has Australia sold half of its gold reserves?
      Sources: bbc.com, cnn.com, reuters.com
-   • Survivors struggle to find help as sexual violence surges in DRC, doctors report
+   • Some G20 leaders chose not to stay at Trump’s resort: Why that matters
      Sources: bbc.com, cnn.com, reuters.com
