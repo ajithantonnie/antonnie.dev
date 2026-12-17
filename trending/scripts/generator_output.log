@@ -1,65 +1,69 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 6 topics
+Already used today: 9 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
-  Added: Watch: Key measures in Burnham's 10-year plan
-  Added: Analysis: Burnham's plan felt like the launch of a personal manifesto
+  Added: House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
+  Added: What's in the prime minister's plan?
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 9 topics for 2026-12-17
+Found 2 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 1
+Need 1 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: US deputy ambassador to UN departs, leaving looming leadership gap
+Added expanded search topic: US deputy ambassador to UN departs, leaving looming leadership gap
+Saved 12 topics for 2026-12-17
 Returning 3 unique trending topics:
-  1. Watch: Key measures in Burnham's 10-year plan (from BBC News)
-  2. Analysis: Burnham's plan felt like the launch of a personal manifesto (from BBC News)
-  3. Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws (from The Guardian)
+  1. House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details (from BBC News)
+  2. What's in the prime minister's plan? (from BBC News)
+  3. US deputy ambassador to UN departs, leaving looming leadership gap (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Watch: Key measures in Burnham's 10-year plan
-Searching Google for: Watch: Key measures in Burnham's 10-year plan
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWatch%253A%252BKey%252Bmeasures%252Bin%252BBurnham%2527s%252B10-year%252Bplan%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUD2drGIuXkNkGIjBLiD-hST7cKkb_A7OCtnI1WmD8eNOh1UDGQ7492YseWAmqsVM_ON9pSKy8u_fOtrAyCGpDUmNkZW5yWgFDYPGYoLLEy8f1Kg
+Processing trending topic: House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
+Searching Google for: House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
+Google search failed: HTTPSConnectionPool(host='www.google.com', port=443): Read timed out. (read timeout=5)
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: watch-key-measures-in-burnhams-10-year-plan_20261217_1619.html
-✓ Created comprehensive article: watch-key-measures-in-burnhams-10-year-plan_20261217_1619.html
+Successfully created file: house-of-lords-to-be-scrapped-in-burnhams-10-year-_20261217_2059.html
+✓ Created comprehensive article: house-of-lords-to-be-scrapped-in-burnhams-10-year-_20261217_2059.html
 
-Processing trending topic: Analysis: Burnham's plan felt like the launch of a personal manifesto
-Searching Google for: Analysis: Burnham's plan felt like the launch of a personal manifesto
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DAnalysis%253A%252BBurnham%2527s%252Bplan%252Bfelt%252Blike%252Bthe%252Blaunch%252Bof%252Ba%252Bpersonal%252Bmanifesto%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUD2drGJKXkNkGIjCNgfpF7Os71z5EIkYprJFHJZYt6fTamze6-qs1ay76x41T8iazS50XOc3QHa-_SP8yCGpDUmNkZW5yWgFDYLLToLzw2ee0VA
+Processing trending topic: What's in the prime minister's plan?
+Searching Google for: What's in the prime minister's plan?
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWhat%2527s%252Bin%252Bthe%252Bprime%252Bminister%2527s%252Bplan%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUcO9zGNCakdkGIjATd5P0VgPjPtxAsK9w9xSBZmShsNEgLAK-XK9DKBGucILLrsUeJSkYPGErNP3NATgyCGpDUmNkZW5yWgFDYOv845fk5fWzzwE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: analysis-burnhams-plan-felt-like-the-launch-of-a-p_20261217_1619.html
-✓ Created comprehensive article: analysis-burnhams-plan-felt-like-the-launch-of-a-p_20261217_1619.html
+Successfully created file: whats-in-the-prime-ministers-plan_20261217_2100.html
+✓ Created comprehensive article: whats-in-the-prime-ministers-plan_20261217_2100.html
 
-Processing trending topic: Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws
-Searching Google for: Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMuseveni%25E2%2580%2599s%252Bson%252Bcalls%252Bfor%252Brepeal%252Bof%252BUganda%25E2%2580%2599s%252Bdraconian%252Banti-gay%252Blaws%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUD2drGJiXkNkGIjBNbBtrFFSYZRh9OUKWxZv9oFcokFD5u8MO8Hu9KMl1fQqMKbkNFMFpk4-yNeP7z80yCGpDUmNkZW5yWgFDYPuqy_PtkaXXsQE
+Processing trending topic: US deputy ambassador to UN departs, leaving looming leadership gap
+Searching Google for: US deputy ambassador to UN departs, leaving looming leadership gap
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUS%252Bdeputy%252Bambassador%252Bto%252BUN%252Bdeparts%252C%252Bleaving%252Blooming%252Bleadership%252Bgap%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUcO9zGNaakdkGIjAlFQKP6YUAdGBTr7rvWjsXrgbPLoA_6xEcqRNCqp1CIv52upP6jN3fXAHx0Q0nzBkyCGpDUmNkZW5yWgFDYIO68YTL3rCMuwE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: musevenis-son-calls-for-repeal-of-ugandas-draconia_20261217_1619.html
-✓ Created comprehensive article: musevenis-son-calls-for-repeal-of-ugandas-draconia_20261217_1619.html
+Successfully created file: us-deputy-ambassador-to-un-departs-leaving-looming_20261217_2100.html
+✓ Created comprehensive article: us-deputy-ambassador-to-un-departs-leaving-looming_20261217_2100.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: poundland-saved-in-last-minute-rescue-deal_20261217_0938.html
-Cleaned old post to keep top 30 limit: philippine-senate-votes-to-impeach-vp-sarah-dutert_20261217_0938.html
-Cleaned old post to keep top 30 limit: moment-blast-rips-through-serbia-explosives-factor_20261212_1210.html
+Cleaned old post to keep top 30 limit: watch-joanne-young-in-bbc-interview-i-could-have-d_20261214_0923.html
+Cleaned old post to keep top 30 limit: survivors-struggle-to-find-help-as-sexual-violence_20261215_0721.html
+Cleaned old post to keep top 30 limit: analysis-burnhams-plan-felt-like-the-launch-of-a-p_20261217_1619.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Watch: Key measures in Burnham's 10-year plan
+   • House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
      Sources: bbc.com, cnn.com, reuters.com
-   • Analysis: Burnham's plan felt like the launch of a personal manifesto
+   • What's in the prime minister's plan?
      Sources: bbc.com, cnn.com, reuters.com
-   • Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws
+   • US deputy ambassador to UN departs, leaving looming leadership gap
      Sources: bbc.com, cnn.com, reuters.com
