@@ -1,65 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
+  Added: Cambridge chancellor denies misconduct towards students after university investigation
   Added: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-  Added: Married at First Sight UK cast members urge Ofcom to investigate show
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-19
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Hull City under investigation by regulator over stadium security disclosure
+Added expanded search topic: ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+Added expanded search topic: Hull City under investigation by regulator over stadium security disclosure
+Saved 6 topics for 2026-12-19
 Returning 3 unique trending topics:
-  1. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO (from BBC News)
-  2. Married at First Sight UK cast members urge Ofcom to investigate show (from BBC News)
-  3. Equatorial Guinea could send man deported by US back to Eritrea, UN warns (from The Guardian)
+  1. Cambridge chancellor denies misconduct towards students after university investigation (from BBC News)
+  2. ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Hull City under investigation by regulator over stadium security disclosure (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-Searching Google for: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DLuigi%252BMangione%252Bsentenced%252Bto%252Bmore%252Bthan%252B35%252Byears%252Bin%252Bprison%252Bfor%252Bkilling%252Bhealthcare%252BCEO%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUZt-RGNfIl9kGIjAmbxjIkEdp8HxlGKe1YdUQmoKj_RIsj1f8y--nmpUQTux5MlcQldzH5KKeChvBC-IyCGpDUmNkZW5yWgFDYKbto_bfrJ_mrgE
+Processing trending topic: Cambridge chancellor denies misconduct towards students after university investigation
+Searching Google for: Cambridge chancellor denies misconduct towards students after university investigation
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DCambridge%252Bchancellor%252Bdenies%252Bmisconduct%252Btowards%252Bstudents%252Bafter%252Buniversity%252Binvestigation%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsyq5iGILlmNkGIjBt2NBaL7tP-C7v10qrWoqiwd8Q4HVf2IbmBgpj8eMmD8Zp62LNpHbKIXStQUJw780yCGpDUmNkZW5yWgFDYPDiveDMkqzt8AE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: luigi-mangione-sentenced-to-more-than-35-years-in-_20261219_0156.html
-✓ Created comprehensive article: luigi-mangione-sentenced-to-more-than-35-years-in-_20261219_0156.html
+Successfully created file: cambridge-chancellor-denies-misconduct-towards-stu_20261219_0730.html
+✓ Created comprehensive article: cambridge-chancellor-denies-misconduct-towards-stu_20261219_0730.html
 
-Processing trending topic: Married at First Sight UK cast members urge Ofcom to investigate show
-Searching Google for: Married at First Sight UK cast members urge Ofcom to investigate show
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMarried%252Bat%252BFirst%252BSight%252BUK%252Bcast%252Bmembers%252Burge%252BOfcom%252Bto%252Binvestigate%252Bshow%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUZt-RGN3Il9kGIjBHWim7Anc-j9J7HrSrngfKeOeJ3A1CsGqwld-yP9uP8Ikf6wI0PfgOdMvju9bTtwgyCGpDUmNkZW5yWgFDYN2RgPa4m-q1qgE
+Processing trending topic: ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+Searching Google for: ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%25E2%2580%2598My%252Bson%252Bstruggles%252Bto%252Bbreathe%25E2%2580%2599%253A%252BSudan%25E2%2580%2599s%252Bdisplaced%252Bface%252Bmedicine%252Bshortages%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsyq5iGIjlmNkGIjAkbHmYfa-ENRMrQ7Z84TFzfte8PfoWRMuRBd7-bqXOsEIMT1WdcfzSK1BbNzqr-uIyCGpDUmNkZW5yWgFDYKf-pMOmmrviDA
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: married-at-first-sight-uk-cast-members-urge-ofcom-_20261219_0156.html
-✓ Created comprehensive article: married-at-first-sight-uk-cast-members-urge-ofcom-_20261219_0156.html
+Successfully created file: my-son-struggles-to-breathe-sudans-displaced-face-_20261219_0730.html
+✓ Created comprehensive article: my-son-struggles-to-breathe-sudans-displaced-face-_20261219_0730.html
 
-Processing trending topic: Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-Searching Google for: Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DEquatorial%252BGuinea%252Bcould%252Bsend%252Bman%252Bdeported%252Bby%252BUS%252Bback%252Bto%252BEritrea%252C%252BUN%252Bwarns%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUZt-RGOPIl9kGIjDdbF5NP4hINnG3ACOIYFgGlEL7pxMFuXAMl7nNJjXQLnUEvYBEiMcFJVcBwv34JvoyCGpDUmNkZW5yWgFDYJ7d6u32kvj1Ew
+Processing trending topic: Hull City under investigation by regulator over stadium security disclosure
+Searching Google for: Hull City under investigation by regulator over stadium security disclosure
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DHull%252BCity%252Bunder%252Binvestigation%252Bby%252Bregulator%252Bover%252Bstadium%252Bsecurity%252Bdisclosure%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsyq5iGI_lmNkGIjDmauQORTVQYJq00Mh9CGGRskoeLrDo_pKzPjgsKgl43g20U2pOKpHze9A4U_Dpqn0yCGpDUmNkZW5yWgFDYIm6mruHj56dXg
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: equatorial-guinea-could-send-man-deported-by-us-ba_20261219_0156.html
-✓ Created comprehensive article: equatorial-guinea-could-send-man-deported-by-us-ba_20261219_0156.html
+Successfully created file: hull-city-under-investigation-by-regulator-over-st_20261219_0730.html
+✓ Created comprehensive article: hull-city-under-investigation-by-regulator-over-st_20261219_0730.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: why-has-the-king-got-involved-in-burnhams-lords-pl_20261218_1341.html
-Cleaned old post to keep top 30 limit: un-approves-unifil-withdrawal-from-lebanon-after-n_20261218_2241.html
-Cleaned old post to keep top 30 limit: equatorial-guinea-could-send-man-deported-by-us-ba_20261218_2240.html
+Cleaned old post to keep top 30 limit: married-at-first-sight-uk-cast-members-urge-ofcom-_20261219_0156.html
+Cleaned old post to keep top 30 limit: luigi-mangione-sentenced-to-more-than-35-years-in-_20261219_0156.html
+Cleaned old post to keep top 30 limit: equatorial-guinea-could-send-man-deported-by-us-ba_20261219_0156.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+   • Cambridge chancellor denies misconduct towards students after university investigation
      Sources: bbc.com, cnn.com, reuters.com
-   • Married at First Sight UK cast members urge Ofcom to investigate show
+   • ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
      Sources: bbc.com, cnn.com, reuters.com
-   • Equatorial Guinea could send man deported by US back to Eritrea, UN warns
+   • Hull City under investigation by regulator over stadium security disclosure
      Sources: bbc.com, cnn.com, reuters.com
