@@ -1,5 +1,5 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 9 topics
+Already used today: 12 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
@@ -9,61 +9,65 @@ Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants
-Found 2 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 1
-Need 1 more unique topics, expanding search...
+Found 0 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 3
+Need 3 more unique topics, expanding search...
 Searching additional news sources...
-  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
-Added expanded search topic: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
-Saved 12 topics for 2026-12-20
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: US Senate fails to pass defence policy budget maybe breaking 65-year streak
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Beirut shooting leaves one person dead after Hezbollah rally
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+Added expanded search topic: US Senate fails to pass defence policy budget maybe breaking 65-year streak
+Added expanded search topic: Beirut shooting leaves one person dead after Hezbollah rally
+Added expanded search topic: More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+Saved 15 topics for 2026-12-20
 Returning 3 unique trending topics:
-  1. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (from BBC News)
-  2. Watch: BBC reports from Hezbollah protest in Beirut (from BBC News)
-  3. Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  1. US Senate fails to pass defence policy budget maybe breaking 65-year streak (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  2. Beirut shooting leaves one person dead after Hezbollah rally (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. More than 60 Palestinians arrested in Israeli raids on occupied West Bank (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-Searching Google for: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTens%252Bof%252Bthousands%252Bof%252BHezbollah%252Bsupporters%252Bstage%252Bmass%252Bprotest%252Bin%252Bcentral%252BBeirut%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKdJ3GO2OoNkGIjC1lMBExgMhDw1QWNDlO0XRNCRQpOXTbwUL34rJ09nd3BCJqDv51YHrRCoBsjkZuAUyAnJSWgFDYNzM87D5qbu47QE
+Processing trending topic: US Senate fails to pass defence policy budget maybe breaking 65-year streak
+Searching Google for: US Senate fails to pass defence policy budget maybe breaking 65-year streak
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUS%252BSenate%252Bfails%252Bto%252Bpass%252Bdefence%252Bpolicy%252Bbudget%252Bmaybe%252Bbreaking%252B65-year%252Bstreak%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQofJRhGIv1oNkGIjAA3dRfPIe0uMhKEZGHs9ivf7QLwP1xuR227QSDF4jaXm5tPegqK9odo3bq88vrxYIyAnJSWgFDYLHynu7Yl6jNRw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: tens-of-thousands-of-hezbollah-supporters-stage-ma_20261220_1650.html
-✓ Created comprehensive article: tens-of-thousands-of-hezbollah-supporters-stage-ma_20261220_1650.html
+Successfully created file: us-senate-fails-to-pass-defence-policy-budget-mayb_20261220_2029.html
+✓ Created comprehensive article: us-senate-fails-to-pass-defence-policy-budget-mayb_20261220_2029.html
 
-Processing trending topic: Watch: BBC reports from Hezbollah protest in Beirut
-Searching Google for: Watch: BBC reports from Hezbollah protest in Beirut
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWatch%253A%252BBBC%252Breports%252Bfrom%252BHezbollah%252Bprotest%252Bin%252BBeirut%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKdJ3GPOOoNkGIjDFwBto0wYN2XocCsuDJIQ3QBmpiWSTRIafgdcDDui-xzpYmM4dNoqkJc_11MLIUHUyAnJSWgFDYMiGoPet--PNrwE
+Processing trending topic: Beirut shooting leaves one person dead after Hezbollah rally
+Searching Google for: Beirut shooting leaves one person dead after Hezbollah rally
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DBeirut%252Bshooting%252Bleaves%252Bone%252Bperson%252Bdead%252Bafter%252BHezbollah%252Brally%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQofJRhGJL1oNkGIjBhtxI7D5jvQqjsIEsCjEUkbmeVlv1HB22Ooez3AOAwE6I4OOKD5lsqVyjzpxsNjt8yAnJSWgFDYLOUwKjwx4jlUQ
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: watch-bbc-reports-from-hezbollah-protest-in-beirut_20261220_1651.html
-✓ Created comprehensive article: watch-bbc-reports-from-hezbollah-protest-in-beirut_20261220_1651.html
+Successfully created file: beirut-shooting-leaves-one-person-dead-after-hezbo_20261220_2029.html
+✓ Created comprehensive article: beirut-shooting-leaves-one-person-dead-after-hezbo_20261220_2029.html
 
-Processing trending topic: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
-Searching Google for: Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DRussia-Ukraine%252Bwar%252Bspillover%253A%252BWhy%252Bship%252Battacks%252Bare%252Bsurging%252Bin%252Bthe%252BBlack%252BSea%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKdJ3GPmOoNkGIjDqu5D7FDJ4JbfVagt-Z6vidc7NEWr2GP5MpoT8rceTSImVd3GnNnxfzlj1cm8Z7SsyAnJSWgFDYMPslrSV2Mi-igE
+Processing trending topic: More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+Searching Google for: More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DMore%252Bthan%252B60%252BPalestinians%252Barrested%252Bin%252BIsraeli%252Braids%252Bon%252Boccupied%252BWest%252BBank%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQofJRhGJj1oNkGIjDh6dBHnpElWD5ZGOKhvujuqBWgRgHNVc3z6t1IONGzW562uQZaU5sHxql_jtjcvjIyAnJSWgFDYPP6gYLJuu3v7AE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: russia-ukraine-war-spillover-why-ship-attacks-are-_20261220_1651.html
-✓ Created comprehensive article: russia-ukraine-war-spillover-why-ship-attacks-are-_20261220_1651.html
+Successfully created file: more-than-60-palestinians-arrested-in-israeli-raid_20261220_2029.html
+✓ Created comprehensive article: more-than-60-palestinians-arrested-in-israeli-raid_20261220_2029.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: kenyas-ogiek-people-accuse-scientists-of-robbery-o_20261220_1141.html
-Cleaned old post to keep top 30 limit: hezbollah-rallies-near-government-hq-as-lebanon-po_20261220_1141.html
-Cleaned old post to keep top 30 limit: eisenkot-says-government-will-not-surrender-as-isr_20261220_1141.html
+Cleaned old post to keep top 30 limit: three-survivors-rescued-after-us-boat-strike-in-pa_20261219_2156.html
+Cleaned old post to keep top 30 limit: russia-ukraine-war-spillover-why-ship-attacks-are-_20261220_1651.html
+Cleaned old post to keep top 30 limit: iran-targets-ship-to-ship-transfers-can-it-drive-d_20261219_1354.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+   • US Senate fails to pass defence policy budget maybe breaking 65-year streak
      Sources: bbc.com, cnn.com, reuters.com
-   • Watch: BBC reports from Hezbollah protest in Beirut
+   • Beirut shooting leaves one person dead after Hezbollah rally
      Sources: bbc.com, cnn.com, reuters.com
-   • Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
+   • More than 60 Palestinians arrested in Israeli raids on occupied West Bank
      Sources: bbc.com, cnn.com, reuters.com
