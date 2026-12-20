@@ -1,65 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Briefings against King over Lords plan must stop, says No 10
-  Added: Police officers injured as Israel anti-government protests turn violent
+  Added: Dozens injured as Israel anti-government protests turn violent
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-20
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+Added expanded search topic: Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
+Added expanded search topic: ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+Saved 6 topics for 2026-12-20
 Returning 3 unique trending topics:
-  1. Briefings against King over Lords plan must stop, says No 10 (from BBC News)
-  2. Police officers injured as Israel anti-government protests turn violent (from BBC News)
-  3. Equatorial Guinea could send man deported by US back to Eritrea, UN warns (from The Guardian)
+  1. Dozens injured as Israel anti-government protests turn violent (from BBC News)
+  2. Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Briefings against King over Lords plan must stop, says No 10
-Searching Google for: Briefings against King over Lords plan must stop, says No 10
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DBriefings%252Bagainst%252BKing%252Bover%252BLords%252Bplan%252Bmust%252Bstop%252C%252Bsays%252BNo%252B10%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQoTLhyGIjDnNkGIjBNBW5UomU-uEd0lo5kNOH4Cn9h1T4CeYr9X2G8sqbD7gGFjiaJ8Q6tLHdjqnfdU6IyCGpDUmNkZW5yWgFDYNOcrNv4nZuEJA
+Processing trending topic: Dozens injured as Israel anti-government protests turn violent
+Searching Google for: Dozens injured as Israel anti-government protests turn violent
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DDozens%252Binjured%252Bas%252BIsrael%252Banti-government%252Bprotests%252Bturn%252Bviolent%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUN1-FGIPcndkGIjCDbxoo7JyM0sVK37c0ck63LRBL2b1TZXz5sdJVCytpuB5tz7EvXW1krthNAeCoY0kyCGpDUmNkZW5yWgFDYMXNxdfXrpjzBQ
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: briefings-against-king-over-lords-plan-must-stop-s_20261220_0030.html
-✓ Created comprehensive article: briefings-against-king-over-lords-plan-must-stop-s_20261220_0030.html
+Successfully created file: dozens-injured-as-israel-anti-government-protests-_20261220_0556.html
+✓ Created comprehensive article: dozens-injured-as-israel-anti-government-protests-_20261220_0556.html
 
-Processing trending topic: Police officers injured as Israel anti-government protests turn violent
-Searching Google for: Police officers injured as Israel anti-government protests turn violent
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DPolice%252Bofficers%252Binjured%252Bas%252BIsrael%252Banti-government%252Bprotests%252Bturn%252Bviolent%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQoTLhyGI_DnNkGIjA8Js_uvVUuLNWdtTg6J1SKEBS7moGbxtZEar1VBhJmDGwBUG6xNWL8FEbxqU0zKQ0yCGpDUmNkZW5yWgFDYMW_9-juoNrEBg
+Processing trending topic: Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
+Searching Google for: Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DVirat%252BKohli%252C%252BShubman%252BGill%252Btons%252Bguide%252BIndia%252Bto%252BODI%252Bseries%252Bwin%252Bover%252BSri%252BLanka%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUN1-FGIrcndkGIjBE94CL9bxnhorpWZCESJVOeqAmRhxUct_FxzRzbhHrSk0t3IEKGepLsY0l9fnigDAyCGpDUmNkZW5yWgFDYLKQkfHk_5eKYA
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: police-officers-injured-as-israel-anti-government-_20261220_0030.html
-✓ Created comprehensive article: police-officers-injured-as-israel-anti-government-_20261220_0030.html
+Successfully created file: virat-kohli-shubman-gill-tons-guide-india-to-odi-s_20261220_0556.html
+✓ Created comprehensive article: virat-kohli-shubman-gill-tons-guide-india-to-odi-s_20261220_0556.html
 
-Processing trending topic: Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-Searching Google for: Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DEquatorial%252BGuinea%252Bcould%252Bsend%252Bman%252Bdeported%252Bby%252BUS%252Bback%252Bto%252BEritrea%252C%252BUN%252Bwarns%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQoTLhyGJXDnNkGIjA-e-tKtw9pbVRVArhbJ-FxvhBmbkaIqvScLnnjWpX6KPGXuVKSWuF_yqB2jUTJqiwyCGpDUmNkZW5yWgFDYMnvzrLHpYXoCw
+Processing trending topic: ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+Searching Google for: ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%25E2%2580%2598Operation%252BLame%25E2%2580%2599%253A%252BMuslims%252Btargeted%252Bas%252Bpolice%252Bin%252BIndia%252Bshoot%252Bsuspects%252Bin%252Bleg%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUN1-FGJDcndkGIjDpVzLT5X__sOlIFMLtgt7QifOi8EHxSusxH5u_jCpK1l0vwApNWkJoqAhhw07Ko14yCGpDUmNkZW5yWgFDYJCJqZnUsfKCbQ
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: equatorial-guinea-could-send-man-deported-by-us-ba_20261220_0030.html
-✓ Created comprehensive article: equatorial-guinea-could-send-man-deported-by-us-ba_20261220_0030.html
+Successfully created file: operation-lame-muslims-targeted-as-police-in-india_20261220_0556.html
+✓ Created comprehensive article: operation-lame-muslims-targeted-as-police-in-india_20261220_0556.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: is-israel-funding-five-palestinian-armed-groups-ac_20261219_1354.html
-Cleaned old post to keep top 30 limit: first-lady-melania-trump-calls-republicans-epstein_20261219_2156.html
-Cleaned old post to keep top 30 limit: cubas-leader-warns-of-hell-on-earth-if-attacked-as_20261219_2156.html
+Cleaned old post to keep top 30 limit: trump-says-he-has-nothing-to-hide-after-congress-o_20261218_1341.html
+Cleaned old post to keep top 30 limit: equatorial-guinea-could-send-man-deported-by-us-ba_20261220_0030.html
+Cleaned old post to keep top 30 limit: briefings-against-king-over-lords-plan-must-stop-s_20261220_0030.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Briefings against King over Lords plan must stop, says No 10
+   • Dozens injured as Israel anti-government protests turn violent
      Sources: bbc.com, cnn.com, reuters.com
-   • Police officers injured as Israel anti-government protests turn violent
+   • Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
      Sources: bbc.com, cnn.com, reuters.com
-   • Equatorial Guinea could send man deported by US back to Eritrea, UN warns
+   • ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
      Sources: bbc.com, cnn.com, reuters.com
