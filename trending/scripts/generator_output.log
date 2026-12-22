@@ -1,69 +1,65 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 9 topics
+Already used today: 0 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
+  Added: US Congress passes AI chip export restrictions in wake of Nvidia scandal
   Added: Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
-  Added: 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
-  Added: King of Egyptian pop Mohamed Mounir dies aged 72
-Found 2 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 1
-Need 1 more unique topics, expanding search...
-Searching additional news sources...
-  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Boat carrying ‘over a dozen migrants’ reaches San Diego beach
-Added expanded search topic: Boat carrying ‘over a dozen migrants’ reaches San Diego beach
-Saved 12 topics for 2026-12-21
+  Added: Ethiopian refugees fleeing fighting told to leave school shelters in Kenya
+Found 3 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 0
+Saved 3 topics for 2026-12-22
 Returning 3 unique trending topics:
-  1. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life (from BBC News)
-  2. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing (from BBC News)
-  3. Boat carrying ‘over a dozen migrants’ reaches San Diego beach (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  1. US Congress passes AI chip export restrictions in wake of Nvidia scandal (from BBC News)
+  2. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life (from BBC News)
+  3. Ethiopian refugees fleeing fighting told to leave school shelters in Kenya (from The Guardian)
+
+Processing trending topic: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Searching Google for: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUS%252BCongress%252Bpasses%252BAI%252Bchip%252Bexport%252Brestrictions%252Bin%252Bwake%252Bof%252BNvidia%252Bscandal%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgRK-b_tGKuYqNkGIjC3JXRu3BxVyYpBykRSCUeENnI9SicC0QGX-FfIBBIjLzWUVMa2RYjkbyssL-HSn7IyCGpDUmNkZW5yWgFDYKXx156y2p224gE
+Using fallback results instead
+Extracting content from: bbc.com
+Extracting content from: cnn.com
+Extracting content from: reuters.com
+Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
+Successfully created file: us-congress-passes-ai-chip-export-restrictions-in-_20261222_0535.html
+✓ Created comprehensive article: us-congress-passes-ai-chip-export-restrictions-in-_20261222_0535.html
 
 Processing trending topic: Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
 Searching Google for: Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DJoanne%252BYoung%252B%2527hero%252Bof%252Bour%252Btime%252C%2527%252Bsays%252Bjudge%252Bas%252Bex-husband%252Bsentenced%252Bto%252Blife%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqXhoGO7sptkGIjAaVwNMo0Z7bXOgJdJ-y66v-Le3hp-0RMzyEe1u784Dbzap3wDjtKw5_9IaeWp_8BEyCGpDUmNkZW5yWgFDYKae_Lro_sWyMg
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DJoanne%252BYoung%252B%2527hero%252Bof%252Bour%252Btime%252C%2527%252Bsays%252Bjudge%252Bas%252Bex-husband%252Bsentenced%252Bto%252Blife%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgRK-b_tGLKYqNkGIjAVLJcY7m5sl72QXw8iV6pEpzAkSub4ReXDHOySenYxej11f09msCZK629_RpbRiFoyCGpDUmNkZW5yWgFDYKSWlpTKvaLidg
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: joanne-young-hero-of-our-time-says-judge-as-ex-hus_20261221_2329.html
-✓ Created comprehensive article: joanne-young-hero-of-our-time-says-judge-as-ex-hus_20261221_2329.html
+Successfully created file: joanne-young-hero-of-our-time-says-judge-as-ex-hus_20261222_0535.html
+✓ Created comprehensive article: joanne-young-hero-of-our-time-says-judge-as-ex-hus_20261222_0535.html
 
-Processing trending topic: 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
-Searching Google for: 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2527There%252Bis%252Bhope%252Band%252Bthere%252Bis%252Ba%252Blife%252Bafter%252Bthis%2527%252B%253A%252BWatch%252BJoanne%252BYoung%252Bspeak%252Bafter%252Bsentencing%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqXhoGPXsptkGIjB5mb1O7JcktxcMWeTXtP8HniqQLg5gBl0BVG10HLcPSkzM-Hw161F64yGHaX5yj_EyCGpDUmNkZW5yWgFDYN732c6Y8bCjhgE
+Processing trending topic: Ethiopian refugees fleeing fighting told to leave school shelters in Kenya
+Searching Google for: Ethiopian refugees fleeing fighting told to leave school shelters in Kenya
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DEthiopian%252Brefugees%252Bfleeing%252Bfighting%252Btold%252Bto%252Bleave%252Bschool%252Bshelters%252Bin%252BKenya%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgRK-b_tGLiYqNkGIjDq3rD7Uwv3lYrJY-zazkkWQkVdVOBVu_SbfmfBcawz5tVTHS_VzyIbSxWYAH1vHtkyCGpDUmNkZW5yWgFDYKbYqbKr3Yu9uAE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: there-is-hope-and-there-is-a-life-after-this-watch_20261221_2330.html
-✓ Created comprehensive article: there-is-hope-and-there-is-a-life-after-this-watch_20261221_2330.html
-
-Processing trending topic: Boat carrying ‘over a dozen migrants’ reaches San Diego beach
-Searching Google for: Boat carrying ‘over a dozen migrants’ reaches San Diego beach
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DBoat%252Bcarrying%252B%25E2%2580%2598over%252Ba%252Bdozen%252Bmigrants%25E2%2580%2599%252Breaches%252BSan%252BDiego%252Bbeach%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqXhoGPzsptkGIjDu3ynDQS9Ofm24cHuMR4N03HGCCSFy4Sj0dDORbv41wPCPESERDsOagSXAEs18_RsyCGpDUmNkZW5yWgFDYOGT0pCPm6fjAQ
-Using fallback results instead
-Extracting content from: bbc.com
-Extracting content from: cnn.com
-Extracting content from: reuters.com
-Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: boat-carrying-over-a-dozen-migrants-reaches-san-di_20261221_2330.html
-✓ Created comprehensive article: boat-carrying-over-a-dozen-migrants-reaches-san-di_20261221_2330.html
+Successfully created file: ethiopian-refugees-fleeing-fighting-told-to-leave-_20261222_0535.html
+✓ Created comprehensive article: ethiopian-refugees-fleeing-fighting-told-to-leave-_20261222_0535.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: kashmirs-papier-mache-christmas-craft-caught-in-cr_20261221_0654.html
-Cleaned old post to keep top 30 limit: king-of-egyptian-pop-mohamed-mounir-dies-aged-72_20261221_1640.html
-Cleaned old post to keep top 30 limit: fresh-strikes-on-putins-crimean-bridge-halt-rail-t_20261221_0013.html
+Cleaned old post to keep top 30 limit: more-than-60-palestinians-arrested-in-israeli-raid_20261220_2029.html
+Cleaned old post to keep top 30 limit: pm-vows-to-take-action-after-anonymous-briefings-a_20261221_1640.html
+Cleaned old post to keep top 30 limit: boat-carrying-over-a-dozen-migrants-reaches-san-di_20261221_2330.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
+   • US Congress passes AI chip export restrictions in wake of Nvidia scandal
+     Sources: bbc.com, cnn.com, reuters.com
    • Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
      Sources: bbc.com, cnn.com, reuters.com
-   • 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
-     Sources: bbc.com, cnn.com, reuters.com
-   • Boat carrying ‘over a dozen migrants’ reaches San Diego beach
+   • Ethiopian refugees fleeing fighting told to leave school shelters in Kenya
      Sources: bbc.com, cnn.com, reuters.com
