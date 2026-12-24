@@ -1,9 +1,9 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 9 topics
+Already used today: 0 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Two-day Christmas ceasefire between Ukraine and Russia begins
-  Added: Deadly strike on Kyiv damages homes and school ahead of ceasefire
+  Added: Drone restrictions introduced at over 150 UK defence sites
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
@@ -11,55 +11,55 @@ Fetching from The Guardian...
   Added: Trump administration blocked from deporting Somali immigrants admitted as refugees
 Found 3 unique trending topics out of 3 total topics
 Topics filtered out due to daily duplicates: 0
-Saved 12 topics for 2026-12-23
+Saved 3 topics for 2026-12-24
 Returning 3 unique trending topics:
   1. Two-day Christmas ceasefire between Ukraine and Russia begins (from BBC News)
-  2. Deadly strike on Kyiv damages homes and school ahead of ceasefire (from BBC News)
+  2. Drone restrictions introduced at over 150 UK defence sites (from BBC News)
   3. Trump administration blocked from deporting Somali immigrants admitted as refugees (from The Guardian)
 
 Processing trending topic: Two-day Christmas ceasefire between Ukraine and Russia begins
 Searching Google for: Two-day Christmas ceasefire between Ukraine and Russia begins
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTwo-day%252BChristmas%252Bceasefire%252Bbetween%252BUkraine%252Band%252BRussia%252Bbegins%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUQBhNGP-EsdkGIjAI0PyzSuhyGbQS-HeuRZwJCifk9DVk31BTzlxSAWVKO9i5cKLbGsOn73kPioQCwQgyCGpDUmNkZW5yWgFDYN3vkuKT4rO9dw
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTwo-day%252BChristmas%252Bceasefire%252Bbetween%252BUkraine%252Band%252BRussia%252Bbegins%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp0fGJKBstkGIjAFk0GHt7ibiTEkuiQg09iU7O544oIHmYlJXXkoDlz7f7ibMOht0VIZP3XxeHZ-VI8yCGpDUmNkZW5yWgFDYPTrtrbp5YivVg
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: two-day-christmas-ceasefire-between-ukraine-and-ru_20261223_2152.html
-✓ Created comprehensive article: two-day-christmas-ceasefire-between-ukraine-and-ru_20261223_2152.html
+Successfully created file: two-day-christmas-ceasefire-between-ukraine-and-ru_20261224_0216.html
+✓ Created comprehensive article: two-day-christmas-ceasefire-between-ukraine-and-ru_20261224_0216.html
 
-Processing trending topic: Deadly strike on Kyiv damages homes and school ahead of ceasefire
-Searching Google for: Deadly strike on Kyiv damages homes and school ahead of ceasefire
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DDeadly%252Bstrike%252Bon%252BKyiv%252Bdamages%252Bhomes%252Band%252Bschool%252Bahead%252Bof%252Bceasefire%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUQBhNGIaFsdkGIjBvZM3aclWHmvbUVdMHKqJJwWbR9bIYaOiHWN3ku6DjKmCGgII5hnkXrsID4ip7LPIyCGpDUmNkZW5yWgFDYKPCtf22tPq6bQ
+Processing trending topic: Drone restrictions introduced at over 150 UK defence sites
+Searching Google for: Drone restrictions introduced at over 150 UK defence sites
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DDrone%252Brestrictions%252Bintroduced%252Bat%252Bover%252B150%252BUK%252Bdefence%252Bsites%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp0fGJiBstkGIjDw8MHrwZNJB2qlLCVWNa44FZLK_3DZ7sgt3JBSMfQ47hM2MKmQLw8YaXE8rU_woCQyCGpDUmNkZW5yWgFDYKDnhvXf8J7opgE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: deadly-strike-on-kyiv-damages-homes-and-school-ahe_20261223_2152.html
-✓ Created comprehensive article: deadly-strike-on-kyiv-damages-homes-and-school-ahe_20261223_2152.html
+Successfully created file: drone-restrictions-introduced-at-over-150-uk-defen_20261224_0217.html
+✓ Created comprehensive article: drone-restrictions-introduced-at-over-150-uk-defen_20261224_0217.html
 
 Processing trending topic: Trump administration blocked from deporting Somali immigrants admitted as refugees
 Searching Google for: Trump administration blocked from deporting Somali immigrants admitted as refugees
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTrump%252Badministration%252Bblocked%252Bfrom%252Bdeporting%252BSomali%252Bimmigrants%252Badmitted%252Bas%252Brefugees%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUQBhNGIyFsdkGIjB4xjUWZtDA2CKk6I242vsCJ2CMCJCDm_L1dI85z-OMbudJojhZg6xz_EB4305bx-IyCGpDUmNkZW5yWgFDYN3p8MfJtPb_jgE
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTrump%252Badministration%252Bblocked%252Bfrom%252Bdeporting%252BSomali%252Bimmigrants%252Badmitted%252Bas%252Brefugees%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp0fGJ6BstkGIjAWhgRKD2lfkfdL1Q9SgjFTF3bZyXa7qhNE8W-SKjD2YNh22cg4kbS-0ajdbwBGrUkyCGpDUmNkZW5yWgFDYM3hv7KDmOyvGA
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: trump-administration-blocked-from-deporting-somali_20261223_2152.html
-✓ Created comprehensive article: trump-administration-blocked-from-deporting-somali_20261223_2152.html
+Successfully created file: trump-administration-blocked-from-deporting-somali_20261224_0217.html
+✓ Created comprehensive article: trump-administration-blocked-from-deporting-somali_20261224_0217.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: spain-withdraws-from-eurovision-over-gaza-for-seco_20261223_1620.html
-Cleaned old post to keep top 30 limit: hollywood-remembers-extraordinary-clint-eastwood-a_20261223_1620.html
-Cleaned old post to keep top 30 limit: camera-captures-a-lot-if-you-allow-it-eastwood-on-_20261223_1620.html
+Cleaned old post to keep top 30 limit: us-congress-passes-ai-chip-export-restrictions-in-_20261222_0535.html
+Cleaned old post to keep top 30 limit: two-day-christmas-ceasefire-between-ukraine-and-ru_20261223_2152.html
+Cleaned old post to keep top 30 limit: deadly-strike-on-kyiv-damages-homes-and-school-ahe_20261223_2152.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
    • Two-day Christmas ceasefire between Ukraine and Russia begins
      Sources: bbc.com, cnn.com, reuters.com
-   • Deadly strike on Kyiv damages homes and school ahead of ceasefire
+   • Drone restrictions introduced at over 150 UK defence sites
      Sources: bbc.com, cnn.com, reuters.com
    • Trump administration blocked from deporting Somali immigrants admitted as refugees
      Sources: bbc.com, cnn.com, reuters.com
