@@ -1,5 +1,5 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 6 topics
+Already used today: 9 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Police investigating double murderer Simon Levy over new sexual assault reports
@@ -9,57 +9,65 @@ Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 9 topics for 2026-12-26
+Found 0 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 3
+Need 3 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Paraguay announces evacuation of town before anticipated El Nino flooding
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Can the US block China’s access to AI chips?
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+Added expanded search topic: Paraguay announces evacuation of town before anticipated El Nino flooding
+Added expanded search topic: Can the US block China’s access to AI chips?
+Added expanded search topic: Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+Saved 12 topics for 2026-12-26
 Returning 3 unique trending topics:
-  1. Police investigating double murderer Simon Levy over new sexual assault reports (from BBC News)
-  2. Finland accuses Russia of new airspace violation, days after shooting down suspected missile (from BBC News)
-  3. Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election (from The Guardian)
+  1. Paraguay announces evacuation of town before anticipated El Nino flooding (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  2. Can the US block China’s access to AI chips? (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Police investigating double murderer Simon Levy over new sexual assault reports
-Searching Google for: Police investigating double murderer Simon Levy over new sexual assault reports
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DPolice%252Binvestigating%252Bdouble%252Bmurderer%252BSimon%252BLevy%252Bover%252Bnew%252Bsexual%252Bassault%252Breports%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQ5mgYjGMjKv9kGIjBjXpREYeqYR-TU69vX4pgJYaH2I8_-gdTJe7eydc11gkCkjdaoqm-3Oo6MNgNfUOgyCGpDUmNkZW5yWgFDYJ7UyLLzgvKqfw
+Processing trending topic: Paraguay announces evacuation of town before anticipated El Nino flooding
+Searching Google for: Paraguay announces evacuation of town before anticipated El Nino flooding
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DParaguay%252Bannounces%252Bevacuation%252Bof%252Btown%252Bbefore%252Banticipated%252BEl%252BNino%252Bflooding%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUbUeCGPa7wNkGIjD3PnzgNE3R3TnKbCL_exl5vbWrJdmI0B37W6m4zXsbJTbBXNsL4Egl9bU1kb-Kn_IyCGpDUmNkZW5yWgFDYJ75h8ik-ZqZQw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: police-investigating-double-murderer-simon-levy-ov_20261226_1603.html
-✓ Created comprehensive article: police-investigating-double-murderer-simon-levy-ov_20261226_1603.html
+Successfully created file: paraguay-announces-evacuation-of-town-before-antic_20261226_2005.html
+✓ Created comprehensive article: paraguay-announces-evacuation-of-town-before-antic_20261226_2005.html
 
-Processing trending topic: Finland accuses Russia of new airspace violation, days after shooting down suspected missile
-Searching Google for: Finland accuses Russia of new airspace violation, days after shooting down suspected missile
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DFinland%252Baccuses%252BRussia%252Bof%252Bnew%252Bairspace%252Bviolation%252C%252Bdays%252Bafter%252Bshooting%252Bdown%252Bsuspected%252Bmissile%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQ5mgYjGM_Kv9kGIjAB_y53RXwKgch5t6HopD476xo9CJ8znxXvfsN4cUKfilWdpQdZNtFSQTNk2hnI8qoyCGpDUmNkZW5yWgFDYJ2jneTklKjfaQ
+Processing trending topic: Can the US block China’s access to AI chips?
+Searching Google for: Can the US block China’s access to AI chips?
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DCan%252Bthe%252BUS%252Bblock%252BChina%25E2%2580%2599s%252Baccess%252Bto%252BAI%252Bchips%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUbUeCGPy7wNkGIjC-k7VTM-yVTY7nVTV4ThbW5ff_0Y72Kl8y381EpdA_CAjwkEKZtaBhQ9y0wTKj9SwyCGpDUmNkZW5yWgFDYN7Y-tOf7IxI
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: finland-accuses-russia-of-new-airspace-violation-d_20261226_1603.html
-✓ Created comprehensive article: finland-accuses-russia-of-new-airspace-violation-d_20261226_1603.html
+Successfully created file: can-the-us-block-chinas-access-to-ai-chips_20261226_2005.html
+✓ Created comprehensive article: can-the-us-block-chinas-access-to-ai-chips_20261226_2005.html
 
-Processing trending topic: Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
-Searching Google for: Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DEconomic%252Bhardship%252Bbites%252Bas%252BNigeria%25E2%2580%2599s%252Bpresident%252B%25E2%2580%2598T-Pain%25E2%2580%2599%252Bseeks%252Bre-election%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQ5mgYjGNXKv9kGIjDwxw9QUocaDY7Rbivoh7mvaL0WIchc0qpGeJM9U2K7GwKsfeZsUKayUNXaJv8wr3gyCGpDUmNkZW5yWgFDYMrV1umtx5mjvQE
+Processing trending topic: Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+Searching Google for: Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DUkraine%252Baccuses%252BRussia%252Bof%252Bfiring%252BNorth%252BKorean%252Bmissiles%252Bat%252BKyiv%252Bpower%252Bplant%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUbUeCGIO8wNkGIjBmELxeCmMQ50UkTSezhuwd0uKONn5y7WQpYpOHVoMaod_i3XQQWLlhJbiX7G2B2_IyCGpDUmNkZW5yWgFDYNbjp8_aicz2Aw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: economic-hardship-bites-as-nigerias-president-t-pa_20261226_1603.html
-✓ Created comprehensive article: economic-hardship-bites-as-nigerias-president-t-pa_20261226_1603.html
+Successfully created file: ukraine-accuses-russia-of-firing-north-korean-miss_20261226_2005.html
+✓ Created comprehensive article: ukraine-accuses-russia-of-firing-north-korean-miss_20261226_2005.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: technology-must-never-eclipse-light-of-humanity-ki_20261226_0247.html
-Cleaned old post to keep top 30 limit: unlicensed-betting-sponsors-to-be-banned-from-prem_20261226_0928.html
-Cleaned old post to keep top 30 limit: boko-haram-kills-56-chadian-soldiers-amid-surge-in_20261226_0929.html
+Cleaned old post to keep top 30 limit: russia-strikes-leave-much-of-kyiv-without-water-af_20261226_0928.html
+Cleaned old post to keep top 30 limit: finland-accuses-russia-of-new-airspace-violation-d_20261226_1603.html
+Cleaned old post to keep top 30 limit: economic-hardship-bites-as-nigerias-president-t-pa_20261226_1603.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Police investigating double murderer Simon Levy over new sexual assault reports
+   • Paraguay announces evacuation of town before anticipated El Nino flooding
      Sources: bbc.com, cnn.com, reuters.com
-   • Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+   • Can the US block China’s access to AI chips?
      Sources: bbc.com, cnn.com, reuters.com
-   • Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
+   • Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
      Sources: bbc.com, cnn.com, reuters.com
