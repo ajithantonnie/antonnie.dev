@@ -1,65 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 9 topics
+Already used today: 12 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Funeral held for Hezbollah commander killed in Israeli strike
-  Added: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+  Added: Trump says he will not sign bill that puts tight limits on AI chip exports
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: At least 21 die in Cameroon stadium crush before show by French rapper Tiakola
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 12 topics for 2026-12-27
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
+Added expanded search topic: Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+Added expanded search topic: Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
+Saved 15 topics for 2026-12-27
 Returning 3 unique trending topics:
-  1. Funeral held for Hezbollah commander killed in Israeli strike (from BBC News)
-  2. Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (from BBC News)
-  3. At least 21 die in Cameroon stadium crush before show by French rapper Tiakola (from The Guardian)
+  1. Trump says he will not sign bill that puts tight limits on AI chip exports (from BBC News)
+  2. Boat accident in Ecuador kills at least six during El Nino-fuelled storms (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Arsenal draw at relegation-threated Crystal Palace as Disasi levels late (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Funeral held for Hezbollah commander killed in Israeli strike
-Searching Google for: Funeral held for Hezbollah commander killed in Israeli strike
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DFuneral%252Bheld%252Bfor%252BHezbollah%252Bcommander%252Bkilled%252Bin%252BIsraeli%252Bstrike%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsrr5BGPDNxdkGIjCzJ409e4Z7A7F-GqcNtzSSFEG26ojK3iGkvu9s8lozpbYTxiGylQAVDqbOyJTD3gEyCGpDUmNkZW5yWgFDYLi6-IDyqei9eA
+Processing trending topic: Trump says he will not sign bill that puts tight limits on AI chip exports
+Searching Google for: Trump says he will not sign bill that puts tight limits on AI chip exports
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTrump%252Bsays%252Bhe%252Bwill%252Bnot%252Bsign%252Bbill%252Bthat%252Bputs%252Btight%252Blimits%252Bon%252BAI%252Bchip%252Bexports%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqH9DGO6_xtkGIjC_vb3LZT1qBeNGhm3LXtiktYL7hqZIQYjJf7Y_1XaFMiWGyAA8DIwoGzzSQQ1nXjAyCGpDUmNkZW5yWgFDYMCkr7u5x8ukeA
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: funeral-held-for-hezbollah-commander-killed-in-isr_20261227_1928.html
-✓ Created comprehensive article: funeral-held-for-hezbollah-commander-killed-in-isr_20261227_1928.html
+Successfully created file: trump-says-he-will-not-sign-bill-that-puts-tight-l_20261227_2332.html
+✓ Created comprehensive article: trump-says-he-will-not-sign-bill-that-puts-tight-l_20261227_2332.html
 
-Processing trending topic: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
-Searching Google for: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DRail%252Bpassengers%252Bin%252Bparts%252Bof%252BUK%252Burged%252Bnot%252Bto%252Btravel%252Bdue%252Bto%252Bdisruption%252Band%252B%2527extremely%252Bbusy%2527%252Bservices%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsrr5BGPfNxdkGIjA_mAts5tG00x2cx9mlKnZmMhks6xR_VTiGuGQyQCdzKmV1PhrKaJ0Q6hqtxV_fdgEyCGpDUmNkZW5yWgFDYMGT-Lz5ipukVw
+Processing trending topic: Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+Searching Google for: Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DBoat%252Baccident%252Bin%252BEcuador%252Bkills%252Bat%252Bleast%252Bsix%252Bduring%252BEl%252BNino-fuelled%252Bstorms%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqH9DGPW_xtkGIjAEifCywKhldGX8co4SKk1sYIpCDozigafxWh1OO3EkrJNg45N3FlHMNQLdIs64WggyCGpDUmNkZW5yWgFDYNHAlpKkgoy9_AE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: rail-passengers-in-parts-of-uk-urged-not-to-travel_20261227_1928.html
-✓ Created comprehensive article: rail-passengers-in-parts-of-uk-urged-not-to-travel_20261227_1928.html
+Successfully created file: boat-accident-in-ecuador-kills-at-least-six-during_20261227_2332.html
+✓ Created comprehensive article: boat-accident-in-ecuador-kills-at-least-six-during_20261227_2332.html
 
-Processing trending topic: At least 21 die in Cameroon stadium crush before show by French rapper Tiakola
-Searching Google for: At least 21 die in Cameroon stadium crush before show by French rapper Tiakola
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DAt%252Bleast%252B21%252Bdie%252Bin%252BCameroon%252Bstadium%252Bcrush%252Bbefore%252Bshow%252Bby%252BFrench%252Brapper%252BTiakola%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsrr5BGP3NxdkGIjDINSgc6EGMxEuKT-_NydA2uRFyUE41bTbN5oYwAJtG-HjXBdLOJYPbvjM1JtaqFpsyCGpDUmNkZW5yWgFDYNyr5dqrjdSa8AE
+Processing trending topic: Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
+Searching Google for: Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DArsenal%252Bdraw%252Bat%252Brelegation-threated%252BCrystal%252BPalace%252Bas%252BDisasi%252Blevels%252Blate%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUqH9DGPu_xtkGIjB_tUEJWihAPiRTiG8M7qgYNEaBAd45FuVtiQRkXLGFDzPN75azQpRPlcYcPQqxzRQyCGpDUmNkZW5yWgFDYM7gie_Q_qfjhgE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: at-least-21-die-in-cameroon-stadium-crush-before-s_20261227_1929.html
-✓ Created comprehensive article: at-least-21-die-in-cameroon-stadium-crush-before-s_20261227_1929.html
+Successfully created file: arsenal-draw-at-relegation-threated-crystal-palace_20261227_2332.html
+✓ Created comprehensive article: arsenal-draw-at-relegation-threated-crystal-palace_20261227_2332.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: rail-passengers-urged-not-to-travel-as-extremely-b_20261227_1416.html
-Cleaned old post to keep top 30 limit: woman-drugged-and-advertised-for-sex-by-husband-sp_20261120_0105.html
-Cleaned old post to keep top 30 limit: finland-accuses-russia-of-new-airspace-violation-d_20261227_0024.html
+Cleaned old post to keep top 30 limit: what-does-the-new-bbc-funding-plan-mean-for-you_20261216_2255.html
+Cleaned old post to keep top 30 limit: rail-passengers-in-parts-of-uk-urged-not-to-travel_20261227_1928.html
+Cleaned old post to keep top 30 limit: at-least-21-die-in-cameroon-stadium-crush-before-s_20261227_1929.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Funeral held for Hezbollah commander killed in Israeli strike
+   • Trump says he will not sign bill that puts tight limits on AI chip exports
      Sources: bbc.com, cnn.com, reuters.com
-   • Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+   • Boat accident in Ecuador kills at least six during El Nino-fuelled storms
      Sources: bbc.com, cnn.com, reuters.com
-   • At least 21 die in Cameroon stadium crush before show by French rapper Tiakola
+   • Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
      Sources: bbc.com, cnn.com, reuters.com
