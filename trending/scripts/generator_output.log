@@ -1,5 +1,5 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Trump said Cuba's drones and weapons were a threat - what do analysts believe?
@@ -9,57 +9,65 @@ Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: ‘It never ended’: former imperial powers accused of perpetuating colonialism
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2026-12-29
+Found 0 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 3
+Need 3 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Aston Villa vs Liverpool: Premier League – Predictions, teams and form
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
+Added expanded search topic: Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?
+Added expanded search topic: Aston Villa vs Liverpool: Premier League – Predictions, teams and form
+Added expanded search topic: Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
+Saved 6 topics for 2026-12-29
 Returning 3 unique trending topics:
-  1. Trump said Cuba's drones and weapons were a threat - what do analysts believe? (from BBC News)
-  2. Bombs and severed ties: What's next after US strikes on Cuba? (from BBC News)
-  3. ‘It never ended’: former imperial powers accused of perpetuating colonialism (from The Guardian)
+  1. Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  2. Aston Villa vs Liverpool: Premier League – Predictions, teams and form (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Trump said Cuba's drones and weapons were a threat - what do analysts believe?
-Searching Google for: Trump said Cuba's drones and weapons were a threat - what do analysts believe?
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTrump%252Bsaid%252BCuba%2527s%252Bdrones%252Band%252Bweapons%252Bwere%252Ba%252Bthreat%252B-%252Bwhat%252Bdo%252Banalysts%252Bbelieve%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp1zGPyXzdkGIjAi-vi7zMi022dcT42nqurUEhloU9N7ViNWAym2SYYQcXHizMo8Sl9MCVlq8kH_OcEyCGpDUmNkZW5yWgFDYKKa_r_qlIPEJQ
+Processing trending topic: Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?
+Searching Google for: Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DTrump%252Bsnubs%252BAI%252Bchip%252Bcurbs%252C%252Bcalls%252BTaiwan%252Bpart%252Bof%252BChina%253A%252BWhat%25E2%2580%2599s%252Bbehind%252Bit%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsuNXoGL2Kz9kGIjCfhT0ssa1XgT4CFTkEK7gBe6Y3hJtZ2VtwZy41WPu7TtOFgJqQoagpm5OCrFz2IB4yCGpDUmNkZW5yWgFDYMKGmNKa85v64gE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: trump-said-cubas-drones-and-weapons-were-a-threat-_20261229_0558.html
-✓ Created comprehensive article: trump-said-cubas-drones-and-weapons-were-a-threat-_20261229_0558.html
+Successfully created file: trump-snubs-ai-chip-curbs-calls-taiwan-part-of-chi_20261229_1435.html
+✓ Created comprehensive article: trump-snubs-ai-chip-curbs-calls-taiwan-part-of-chi_20261229_1435.html
 
-Processing trending topic: Bombs and severed ties: What's next after US strikes on Cuba?
-Searching Google for: Bombs and severed ties: What's next after US strikes on Cuba?
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DBombs%252Band%252Bsevered%252Bties%253A%252BWhat%2527s%252Bnext%252Bafter%252BUS%252Bstrikes%252Bon%252BCuba%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp1zGIKYzdkGIjBFkpuvbrmdUKhSmJPDzG1v0t4ocY2mevU2uqDFZOzvZQjwbdOcIfIJqJAnJwnsVlUyCGpDUmNkZW5yWgFDYJTkrc778p-BpwE
+Processing trending topic: Aston Villa vs Liverpool: Premier League – Predictions, teams and form
+Searching Google for: Aston Villa vs Liverpool: Premier League – Predictions, teams and form
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DAston%252BVilla%252Bvs%252BLiverpool%253A%252BPremier%252BLeague%252B%25E2%2580%2593%252BPredictions%252C%252Bteams%252Band%252Bform%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsuNXoGMOKz9kGIjA1mEqXpxVfjGPd00Ijg4Cwwdmd1luUymK5dQNDJykrcM5jJWiIidD1qSKRDX-0ccQyCGpDUmNkZW5yWgFDYKGY7Mmaj7moEg
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: bombs-and-severed-ties-whats-next-after-us-strikes_20261229_0558.html
-✓ Created comprehensive article: bombs-and-severed-ties-whats-next-after-us-strikes_20261229_0558.html
+Successfully created file: aston-villa-vs-liverpool-premier-league-prediction_20261229_1435.html
+✓ Created comprehensive article: aston-villa-vs-liverpool-premier-league-prediction_20261229_1435.html
 
-Processing trending topic: ‘It never ended’: former imperial powers accused of perpetuating colonialism
-Searching Google for: ‘It never ended’: former imperial powers accused of perpetuating colonialism
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%25E2%2580%2598It%252Bnever%252Bended%25E2%2580%2599%253A%252Bformer%252Bimperial%252Bpowers%252Baccused%252Bof%252Bperpetuating%252Bcolonialism%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp1zGImYzdkGIjA0YHyHoJxtznUwD-2Juy_ghg1Wl8sTirbO6T5i0XI4-gZKAozYCLKb00R47ykMF5EyCGpDUmNkZW5yWgFDYJXbkoGd0taqLw
+Processing trending topic: Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
+Searching Google for: Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DRussian%252Battacks%252Bkill%252Bthree%252Bin%252BUkraine%25E2%2580%2599s%252BZaporizhzhia%252Bbefore%252Bprisoner%252Bswap%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgSsuNXoGMmKz9kGIjDyAiS8CH4h7XDqYlBV3PzvQuSvv92KCBKdaDPV1FNf6JVf1WbXpudVNkpT_xPRo3YyCGpDUmNkZW5yWgFDYN_uusmPm8O74AE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: it-never-ended-former-imperial-powers-accused-of-p_20261229_0558.html
-✓ Created comprehensive article: it-never-ended-former-imperial-powers-accused-of-p_20261229_0558.html
+Successfully created file: russian-attacks-kill-three-in-ukraines-zaporizhzhi_20261229_1435.html
+✓ Created comprehensive article: russian-attacks-kill-three-in-ukraines-zaporizhzhi_20261229_1435.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: its-bombs-not-thunder-cubans-at-home-and-abroad-re_20261228_2342.html
-Cleaned old post to keep top 30 limit: police-investigating-double-murderer-simon-levy-ov_20261227_0024.html
-Cleaned old post to keep top 30 limit: gunmen-kill-at-least-21-in-nigerias-northwest-ahea_20261228_2342.html
+Cleaned old post to keep top 30 limit: trump-says-he-will-not-sign-bill-that-puts-tight-l_20261227_2332.html
+Cleaned old post to keep top 30 limit: trump-said-cubas-drones-and-weapons-were-a-threat-_20261228_2342.html
+Cleaned old post to keep top 30 limit: bombs-and-severed-ties-whats-next-after-us-strikes_20261229_0558.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+   • Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?
      Sources: bbc.com, cnn.com, reuters.com
-   • Bombs and severed ties: What's next after US strikes on Cuba?
+   • Aston Villa vs Liverpool: Premier League – Predictions, teams and form
      Sources: bbc.com, cnn.com, reuters.com
-   • ‘It never ended’: former imperial powers accused of perpetuating colonialism
+   • Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
      Sources: bbc.com, cnn.com, reuters.com
