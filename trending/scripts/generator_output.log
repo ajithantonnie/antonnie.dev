@@ -1,65 +1,71 @@
 Starting enhanced trending news generation for 1 hour(s)...
-Already used today: 0 topics
+Already used today: 3 topics
 Attempting to fetch trending topics from multiple sources...
 Fetching from BBC News...
   Added: Watch: Fireworks, drones and bell tolling at new year celebrations across the world
-  Added: Energy bills rise for millions as new price cap kicks in
+  Added: Storm Eric brings snow and strong wind warnings for parts of UK
 Fetching from CNN...
 Fetching from Reuters...
 Fetching from Associated Press...
 Fetching from The Guardian...
   Added: After 30 years, is the ANC’s domination of South African politics fading?
-Found 3 unique trending topics out of 3 total topics
-Topics filtered out due to daily duplicates: 0
-Saved 3 topics for 2027-01-01
+Found 1 unique trending topics out of 3 total topics
+Topics filtered out due to daily duplicates: 2
+Need 2 more unique topics, expanding search...
+Searching additional news sources...
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
+  Found from Al Jazeera – Breaking News, World News and Video from Al Jazeera: New Year protests erupt in Berlin over house evictions
+Added expanded search topic: Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
+Added expanded search topic: New Year protests erupt in Berlin over house evictions
+Saved 6 topics for 2027-01-01
 Returning 3 unique trending topics:
-  1. Watch: Fireworks, drones and bell tolling at new year celebrations across the world (from BBC News)
-  2. Energy bills rise for millions as new price cap kicks in (from BBC News)
-  3. After 30 years, is the ANC’s domination of South African politics fading? (from The Guardian)
+  1. Storm Eric brings snow and strong wind warnings for parts of UK (from BBC News)
+  2. Why is Trump invoking a Cold War-era anti-communist law after Cuba attack? (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
+  3. New Year protests erupt in Berlin over house evictions (from Al Jazeera – Breaking News, World News and Video from Al Jazeera)
 
-Processing trending topic: Watch: Fireworks, drones and bell tolling at new year celebrations across the world
-Searching Google for: Watch: Fireworks, drones and bell tolling at new year celebrations across the world
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWatch%253A%252BFireworks%252C%252Bdrones%252Band%252Bbell%252Btolling%252Bat%252Bnew%252Byear%252Bcelebrations%252Bacross%252Bthe%252Bworld%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUKOq2GIif3NkGIjB6EoW8O8yXNRX9jWn_7u-jZqXXPs-heDwUnmeMQlL_qyB-pfnohb_9XMUWxPgSeJAyCGpDUmNkZW5yWgFDYP23v5-3t6zosAE
+Processing trending topic: Storm Eric brings snow and strong wind warnings for parts of UK
+Searching Google for: Storm Eric brings snow and strong wind warnings for parts of UK
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DStorm%252BEric%252Bbrings%252Bsnow%252Band%252Bstrong%252Bwind%252Bwarnings%252Bfor%252Bparts%252Bof%252BUK%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp1eGO6G3tkGIjAxbMQi1RpqcneR4UiExMUqnSAuoGOtnr5R1vAdfYCrsGCj4IYe85pU8DMMtO213IcyCGpDUmNkZW5yWgFDYOymjPOF2b-ByAE
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: watch-fireworks-drones-and-bell-tolling-at-new-yea_20270101_0229.html
-✓ Created comprehensive article: watch-fireworks-drones-and-bell-tolling-at-new-yea_20270101_0229.html
+Successfully created file: storm-eric-brings-snow-and-strong-wind-warnings-fo_20270101_1044.html
+✓ Created comprehensive article: storm-eric-brings-snow-and-strong-wind-warnings-fo_20270101_1044.html
 
-Processing trending topic: Energy bills rise for millions as new price cap kicks in
-Searching Google for: Energy bills rise for millions as new price cap kicks in
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DEnergy%252Bbills%252Brise%252Bfor%252Bmillions%252Bas%252Bnew%252Bprice%252Bcap%252Bkicks%252Bin%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUKOq2GI-f3NkGIjCI3VVuCL0mA4MivhCbaYyoTnoQXBhIBwJSrbC7g8r3OMG8oZHoM3yuSPU5dIJ8fVAyCGpDUmNkZW5yWgFDYI_dvuSEl6b8BQ
+Processing trending topic: Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
+Searching Google for: Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DWhy%252Bis%252BTrump%252Binvoking%252Ba%252BCold%252BWar-era%252Banti-communist%252Blaw%252Bafter%252BCuba%252Battack%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp1eGPSG3tkGIjBjVfMwPYnbJ-qt1f6mKFwK8XTvTBHUrnOnAlXeNccMJxthNHVGi1Cy9b6BVO1vhV4yCGpDUmNkZW5yWgFDYOKAz4egweHpOw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: energy-bills-rise-for-millions-as-new-price-cap-ki_20270101_0229.html
-✓ Created comprehensive article: energy-bills-rise-for-millions-as-new-price-cap-ki_20270101_0229.html
+Successfully created file: why-is-trump-invoking-a-cold-war-era-anti-communis_20270101_1044.html
+✓ Created comprehensive article: why-is-trump-invoking-a-cold-war-era-anti-communis_20270101_1044.html
 
-Processing trending topic: After 30 years, is the ANC’s domination of South African politics fading?
-Searching Google for: After 30 years, is the ANC’s domination of South African politics fading?
-Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DAfter%252B30%252Byears%252C%252Bis%252Bthe%252BANC%25E2%2580%2599s%252Bdomination%252Bof%252BSouth%252BAfrican%252Bpolitics%252Bfading%253F%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQUKOq2GJWf3NkGIjCQvKRYCNdBlUD_tctaRRi1UWUuUHl-uf1j43R0pAXTdzTpnK2wK3RuKgeOdV_8rLUyCGpDUmNkZW5yWgFDYOXZvJjPtde28wE
+Processing trending topic: New Year protests erupt in Berlin over house evictions
+Searching Google for: New Year protests erupt in Berlin over house evictions
+Google search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DNew%252BYear%252Bprotests%252Berupt%252Bin%252BBerlin%252Bover%252Bhouse%252Bevictions%26num%3D5%26hl%3Den%26start%3D0&hl=en&q=EgQDKp1eGPuG3tkGIjCQIh9yKijgX0ASnX5kJVXMO31E2md3k_hYsR598n166AOnPN1k1TAmj_PqbkgNxroyCGpDUmNkZW5yWgFDYMWJocyCz7rKJw
 Using fallback results instead
 Extracting content from: bbc.com
 Extracting content from: cnn.com
 Extracting content from: reuters.com
 Request error for https://reuters.com/news: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/news
-Successfully created file: after-30-years-is-the-ancs-domination-of-south-afr_20270101_0229.html
-✓ Created comprehensive article: after-30-years-is-the-ancs-domination-of-south-afr_20270101_0229.html
+Successfully created file: new-year-protests-erupt-in-berlin-over-house-evict_20270101_1044.html
+✓ Created comprehensive article: new-year-protests-erupt-in-berlin-over-house-evict_20270101_1044.html
 ✓ Updated index.html with 10 total headlines (newest first)
-Cleaned old post to keep top 30 limit: trump-signs-legislation-to-ban-chinese-cars-from-u_20261231_1601.html
-Cleaned old post to keep top 30 limit: trump-says-us-talking-to-cuba-on-daily-basis-after_20261230_1020.html
-Cleaned old post to keep top 30 limit: it-never-ended-former-imperial-powers-accused-of-p_20261229_0558.html
+Cleaned old post to keep top 30 limit: this-is-no-way-to-live-cubans-call-for-change-afte_20261231_2148.html
+Cleaned old post to keep top 30 limit: palestinian-american-detained-by-israel-on-hunger-_20261231_1601.html
+Cleaned old post to keep top 30 limit: after-30-years-is-the-ancs-domination-of-south-afr_20270101_0229.html
 
 🎉 Generation complete! Created 3 new comprehensive articles
 
 📊 Summary: Generated 3 articles with:
-   • Watch: Fireworks, drones and bell tolling at new year celebrations across the world
+   • Storm Eric brings snow and strong wind warnings for parts of UK
      Sources: bbc.com, cnn.com, reuters.com
-   • Energy bills rise for millions as new price cap kicks in
+   • Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
      Sources: bbc.com, cnn.com, reuters.com
-   • After 30 years, is the ANC’s domination of South African politics fading?
+   • New Year protests erupt in Berlin over house evictions
      Sources: bbc.com, cnn.com, reuters.com
